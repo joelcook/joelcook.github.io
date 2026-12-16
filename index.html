@@ -741,20 +741,72 @@
         }
 
         .writing li {
-            margin: 4px 0;
+            margin: 5px 0;
         }
 
         .writing time {
+            color: #666666;
             display: inline-block;
-            min-width: 76px;
+            min-width: 82px;
         }
 
-        .publications-heading {
-            margin-top: 44px;
+        .writing-intro {
+            font-size: 17px;
+            margin: 0 0 18px;
+            max-width: 830px;
         }
 
-        .pub-meta {
-            color: #6f6f6f;
+        .publications {
+            margin: 0 auto;
+            max-width: 970px;
+            padding: 0 15px;
+        }
+
+        .pub {
+            border-left: 4px solid #aaaaaa;
+            font-size: 16px;
+            margin-bottom: 16px;
+            padding: 2px 0 2px 12px;
+        }
+
+        .pub:last-child {
+            margin-bottom: 0;
+        }
+
+        .pub-title {
+            color: #333333;
+            display: inline;
+            font-weight: 600;
+        }
+
+        .pub-venue {
+            color: #008800;
+            display: inline;
+            margin-left: 6px;
+        }
+
+        .pub-detail {
+            color: #555555;
+            display: block;
+            margin-top: 3px;
+            max-width: 800px;
+        }
+
+        .misc {
+            margin: 48px auto 0;
+            max-width: 970px;
+            padding: 0 15px;
+        }
+
+        .misc ul {
+            font-size: 16px;
+            margin: 0;
+            max-width: 830px;
+            padding-left: 20px;
+        }
+
+        .misc li {
+            margin: 6px 0;
         }
 
         ul.freelance-intro {
@@ -912,8 +964,7 @@
     <hr class="top-rule" />
 
     <main>
-        <section class="timeline" aria-label="Work timeline">
-            <h2 class="section-heading">work</h2>
+        <section class="timeline" aria-label="Work history">
 
             <article class="timeline-item">
                 <div class="date">2025 - </div>
@@ -1136,7 +1187,89 @@
             </div>
         </section>
 
-        <section class="band band-white" aria-labelledby="freelance-title">
+        <section class="band band-white" aria-labelledby="publications-title">
+            <div class="publications">
+                <h2 class="section-heading" id="publications-title">publications &amp; press</h2>
+
+                <div class="pub">
+                    <div class="pub-title"><a href="https://blog.superhuman.com/indian-river-state-college-ai-groundwork/" target="_blank" rel="noopener noreferrer">Before the Agents: What Indian River State College Built First</a></div>
+                    <div class="pub-venue">Superhuman · Dec 2026 (quoted)</div>
+                    <div class="pub-detail">Quoted on preparing institutional data before choosing frontier models and building the college’s structured data layer.</div>
+                </div>
+
+                <div class="pub">
+                    <div class="pub-title"><a href="https://irsctheriver.substack.com/p/how-indian-river-is-becoming-an-ai" target="_blank" rel="noopener noreferrer">How Indian River Is Becoming an AI-Ready College</a></div>
+                    <div class="pub-venue">IRSC Substack · Oct 2026 (author)</div>
+                    <div class="pub-detail">Joel Cook — why AI readiness is mostly a data management problem, and how we turned scattered calendars, fee pages, and PDFs into machine-readable college data.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band" aria-labelledby="writing-title">
+            <div class="writing">
+                <h2 class="section-heading" id="writing-title"><a href="/blog/">featured writing</a></h2>
+                <p class="writing-intro">Short release notes on what I built, what it saved, and what broke along the way (<a href="/blog/">all posts</a> · <a href="/feed.xml">RSS</a>).</p>
+                <ul>
+                    <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/cutting-wire-bytes-by-three-quarters/">Wire bytes: 74% smaller pages, 64% smaller chat streams</a></li>
+                    <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/engineering-manuals-on-one-gpu/">7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</a></li>
+                    <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/irsc-learn-no-framework-one-gpu/">IRSC Learn: 50 open textbooks, no frontend framework, 196 ms local AI</a></li>
+                    <li><time datetime="2026-10-24">Oct 2026</time> <a href="/blog/embeddings-lost-so-i-trained-one/">Search: 48% more accurate, 26% faster, 29% cheaper</a></li>
+                    <li><time datetime="2026-10-21">Oct 2026</time> <a href="/blog/search-the-site-dont-copy-it/">RiverGuide 2 searches the college’s own 2,389 pages</a></li>
+                    <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">946,091 document records sorted in-house, not by a $600,000 contract</a></li>
+                    <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/eighty-four-percent-less-on-hosting/">Hosting: $50,000 down to $8,000</a></li>
+                    <li><time datetime="2026-07-23">Jul 2026</time> <a href="/blog/the-patch-that-came-too-late/">Our giving site was hacked. A leftover API token kept the attacker in.</a></li>
+                    <li><time datetime="2026-06-23">Jun 2026</time> <a href="/blog/the-chatbot-that-wasnt-allowed-to-guess/">RiverGuide: 9,000+ chats a week, $47,000 a year less</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="band band-white" aria-labelledby="pet-projects-title">
+            <div class="band-inner">
+                <h2 class="section-heading" id="pet-projects-title">pet projects</h2>
+                <div class="project">
+                    <a href="https://github.com/joelcook/riverguide-retriever"><img src="images/thumb-retriever.jpg" width="240" height="240" alt="" /></a>
+                    <div class="project-text">
+                    <p class="project-name"><strong><a href="https://github.com/joelcook/riverguide-retriever">RiverGuide Retriever</a></strong></p>
+                    <p class="project-stats"><strong>88%</strong> of real questions answered, not 59% · <strong>902</strong> of 942 unseen pages found, not 631</p>
+                    <p>Qwen3-Embedding-0.6B, fine-tuned to find the college page a student means by RN, BSN, or rad tech.</p>
+                    <ul>
+                        <li><strong>New abbreviations:</strong> 67 of 75 found, against 51 for keyword search.</li>
+                        <li><strong>Live:</strong> in RiverGuide since 24 October. It searches first, and Qwen answers with a third fewer model calls (<a href="/blog/embeddings-lost-so-i-trained-one/">write-up</a>).</li>
+                        <li><strong>Free:</strong> on <a href="https://huggingface.co/joeltcook/riverguide-retriever-full">Hugging Face</a>.</li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="project">
+                    <a href="https://github.com/joelcook/swellsign"><img src="images/thumb-swell-sign.jpg" width="240" height="240" alt="" /></a>
+                    <div class="project-text">
+                    <p class="project-name"><strong><a href="https://github.com/joelcook/swellsign">Swell Sign</a></strong></p>
+                    <p>A lo-fi LED sign that shows live NOAA buoy data.</p>
+                    </div>
+                </div>
+                <div class="project">
+                    <a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm"><img src="images/thumb-killnewsfeed.jpg" width="240" height="240" alt="" /></a>
+                    <div class="project-text">
+                    <p class="project-name"><strong><a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm">Kill News Feed for LinkedIn</a></strong></p>
+                    <p>A Chrome extension that removes LinkedIn’s news feed, so you can check messages without the scroll. Inspired by Neal Wu’s original for Facebook (<a href="https://github.com/joelcook/KillNewsFeed-LinkedIn">source</a>).</p>
+                    </div>
+                </div>
+                <div class="project">
+                    <a href="https://github.com/joelcook/bento"><img src="images/thumb-bento.jpg" width="240" height="240" alt="" /></a>
+                    <div class="project-text">
+                    <p class="project-name"><strong><a href="https://github.com/joelcook/bento">Bento</a></strong></p>
+                    <p class="project-stats"><strong>1</strong> source file · <strong>2</strong> editors · <strong>7</strong> languages</p>
+                    <p>A small native text editor in C, grown from antirez’s <a href="https://github.com/antirez/kilo">kilo</a>.</p>
+                    <ul>
+                        <li><strong>Two editors from one file:</strong> a raylib GUI, and a terminal editor that draws with plain VT100 escapes.</li>
+                        <li><strong>Features:</strong> tabs, a project sidebar, quick open, a command palette, and session restore.</li>
+                        <li><strong>Syntax highlighting:</strong> seven languages.</li>
+                    </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band" aria-labelledby="freelance-title">
             <div class="band-inner">
                 <h2 class="section-heading" id="freelance-title">freelance</h2>
                 <p class="project-stats freelance-intro"><strong>15</strong> launch sites, mostly for Stellantis brands</p>
@@ -1196,75 +1329,7 @@
             </div>
         </section>
 
-        <section class="band" aria-labelledby="pet-projects-title">
-            <div class="band-inner">
-                <h2 class="section-heading" id="pet-projects-title">pet projects</h2>
-                <div class="project">
-                    <a href="https://github.com/joelcook/riverguide-retriever"><img src="images/thumb-retriever.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://github.com/joelcook/riverguide-retriever">RiverGuide Retriever</a></strong></p>
-                    <p class="project-stats"><strong>88%</strong> of real questions answered, not 59% · <strong>902</strong> of 942 unseen pages found, not 631</p>
-                    <p>Qwen3-Embedding-0.6B, fine-tuned to find the college page a student means by RN, BSN, or rad tech.</p>
-                    <ul>
-                        <li><strong>New abbreviations:</strong> 67 of 75 found, against 51 for keyword search.</li>
-                        <li><strong>Live:</strong> in RiverGuide since 24 October. It searches first, and Qwen answers with a third fewer model calls (<a href="/blog/embeddings-lost-so-i-trained-one/">write-up</a>).</li>
-                        <li><strong>Free:</strong> on <a href="https://huggingface.co/joeltcook/riverguide-retriever-full">Hugging Face</a>.</li>
-                    </ul>
-                    </div>
-                </div>
-                <div class="project">
-                    <a href="https://github.com/joelcook/swellsign"><img src="images/thumb-swell-sign.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://github.com/joelcook/swellsign">Swell Sign</a></strong></p>
-                    <p>A lo-fi LED sign that shows live NOAA buoy data.</p>
-                    </div>
-                </div>
-                <div class="project">
-                    <a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm"><img src="images/thumb-killnewsfeed.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm">Kill News Feed for LinkedIn</a></strong></p>
-                    <p>A Chrome extension that removes LinkedIn’s news feed, so you can check messages without the scroll. Inspired by Neal Wu’s original for Facebook (<a href="https://github.com/joelcook/KillNewsFeed-LinkedIn">source</a>).</p>
-                    </div>
-                </div>
-                <div class="project">
-                    <a href="https://github.com/joelcook/bento"><img src="images/thumb-bento.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://github.com/joelcook/bento">Bento</a></strong></p>
-                    <p class="project-stats"><strong>1</strong> source file · <strong>2</strong> editors · <strong>7</strong> languages</p>
-                    <p>A small native text editor in C, grown from antirez’s <a href="https://github.com/antirez/kilo">kilo</a>.</p>
-                    <ul>
-                        <li><strong>Two editors from one file:</strong> a raylib GUI, and a terminal editor that draws with plain VT100 escapes.</li>
-                        <li><strong>Features:</strong> tabs, a project sidebar, quick open, a command palette, and session restore.</li>
-                        <li><strong>Syntax highlighting:</strong> seven languages.</li>
-                    </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="band band-white" aria-labelledby="writing-title">
-            <div class="writing">
-            <h2 class="section-heading" id="writing-title"><a href="/blog/">writing</a></h2>
-            <ul>
-                <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/cutting-wire-bytes-by-three-quarters/">Wire bytes: 74% smaller pages, 64% smaller chat streams</a></li>
-                <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/engineering-manuals-on-one-gpu/">7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</a></li>
-                <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/irsc-learn-no-framework-one-gpu/">IRSC Learn: 50 open textbooks, no frontend framework, 196 ms local AI</a></li>
-                <li><time datetime="2026-10-24">Oct 2026</time> <a href="/blog/embeddings-lost-so-i-trained-one/">Search: 48% more accurate, 26% faster, 29% cheaper</a></li>
-                <li><time datetime="2026-10-21">Oct 2026</time> <a href="/blog/search-the-site-dont-copy-it/">RiverGuide 2 searches the college’s own 2,389 pages</a></li>
-                <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">946,091 document records sorted in-house, not by a $600,000 contract</a></li>
-                <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/eighty-four-percent-less-on-hosting/">Hosting: $50,000 down to $8,000</a></li>
-                <li><time datetime="2026-07-23">Jul 2026</time> <a href="/blog/the-patch-that-came-too-late/">Our giving site was hacked. A leftover API token kept the attacker in.</a></li>
-                <li><time datetime="2026-06-23">Jun 2026</time> <a href="/blog/the-chatbot-that-wasnt-allowed-to-guess/">RiverGuide: 9,000+ chats a week, $47,000 a year less</a></li>
-            </ul>
-            <h2 class="section-heading publications-heading" id="publications-title">publications &amp; press</h2>
-            <ul>
-                <li><time datetime="2026-12-10">Dec 2026</time> <a href="https://blog.superhuman.com/indian-river-state-college-ai-groundwork/" target="_blank" rel="noopener noreferrer">Before the Agents: What Indian River State College Built First</a><span class="pub-meta"> · Superhuman (quoted)</span></li>
-                <li><time datetime="2026-10-27">Oct 2026</time> <a href="https://irsctheriver.substack.com/p/how-indian-river-is-becoming-an-ai" target="_blank" rel="noopener noreferrer">How Indian River Is Becoming an AI-Ready College</a><span class="pub-meta"> · IRSC Substack (author)</span></li>
-            </ul>
-            </div>
-        </section>
-
-        <section class="band" aria-label="companies and brands">
+        <section class="band band-white" aria-label="Companies, brands, and misc">
             <div class="logo-jacket">
                     <h2>Nascar Jacket</h2>
                     <div class="jacket-grid">
@@ -1323,6 +1388,15 @@
                             <img src="images/logos/mangmachine.png" width="46" height="46" alt="MangMachine" />
                         </a>
                     </div>
+            </div>
+
+            <div class="misc">
+                <h2 class="section-heading" id="misc-title">misc</h2>
+                <ul>
+                    <li>One-page resume in <a href="/resume/">HTML</a> or <a href="/joel-cook-resume.pdf">PDF</a>.</li>
+                    <li>Machine-readable profile at <a href="/llms.txt">llms.txt</a> and posts via <a href="/feed.xml">RSS</a>.</li>
+                    <li>0 frameworks were used to build this site — plain static HTML and CSS, no build step, no client JavaScript.</li>
+                </ul>
             </div>
         </section>
     </main>
