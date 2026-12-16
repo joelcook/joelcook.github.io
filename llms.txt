@@ -43,6 +43,11 @@ Earlier, Joel shipped Ballad Health's HIPAA-compliant patient app on Epic's MyCh
 - [Our giving site was hacked. A leftover API token kept the attacker in.](https://joelcook.github.io/blog/the-patch-that-came-too-late/)
 - [RiverGuide: 9,000+ chats a week, $47,000 a year less](https://joelcook.github.io/blog/the-chatbot-that-wasnt-allowed-to-guess/)
 
+## Publications & Press
+
+- [Before the Agents: What Indian River State College Built First](https://blog.superhuman.com/indian-river-state-college-ai-groundwork/) (Dec 2026, Superhuman — quoted on preparing institutional data before choosing frontier models)
+- [How Indian River Is Becoming an AI-Ready College](https://irsctheriver.substack.com/p/how-indian-river-is-becoming-an-ai) (Oct 2026, IRSC Substack — authored on building clean, machine-readable college data foundations)
+
 ## Contact
 
 - [Email](mailto:joeltcook93@gmail.com)
