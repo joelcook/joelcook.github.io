@@ -46,4 +46,4 @@ Earlier, Joel shipped Ballad Health's HIPAA-compliant patient app on Epic's MyCh
 - [LinkedIn](https://www.linkedin.com/in/joelcook1/)
 - [GitHub](https://github.com/joelcook)
 - [Hugging Face](https://huggingface.co/joeltcook)
-- [X](https://x.com/JoelCook441928)
+- [X](https://x.com/JoelTCook_)
