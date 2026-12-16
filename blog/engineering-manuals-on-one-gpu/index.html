@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail — Joel Cook</title>
+    <meta name="title" content="7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail" />
+    <meta name="description"
+        content="A local-first search and verification pipeline built for 15 official state engineering design manuals, measured against a paid cloud RAG baseline across 163 questions." />
+    <meta name="author" content="Joel Cook" />
+    <link rel="canonical" href="https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/" />
+    <link rel="alternate" type="application/rss+xml" title="Joel Cook" href="https://joelcook.github.io/feed.xml" />
+    <link rel="me" href="https://www.linkedin.com/in/joelcook1/" />
+    <link rel="me" href="mailto:joeltcook93@gmail.com" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Joel Cook" />
+    <meta property="og:url" content="https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/" />
+    <meta property="og:title" content="7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail" />
+    <meta property="og:description"
+        content="A local-first search and verification pipeline built for 15 official state engineering design manuals, measured against a paid cloud RAG baseline across 163 questions." />
+    <meta property="og:image" content="https://joelcook.github.io/images/me.jpeg" />
+    <meta property="article:published_time" content="2026-12-15" />
+    <meta property="article:modified_time" content="2026-12-15" />
+    <meta property="article:author" content="https://www.linkedin.com/in/joelcook1/" />
+
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:url" content="https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/" />
+    <meta property="twitter:title" content="7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail" />
+    <meta property="twitter:description"
+        content="A local-first search and verification pipeline built for 15 official state engineering design manuals, measured against a paid cloud RAG baseline across 163 questions." />
+    <meta property="twitter:image" content="https://joelcook.github.io/images/me.jpeg" />
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail", "description": "A local-first search and verification pipeline built for 15 official state engineering design manuals, measured against a paid cloud RAG baseline across 163 questions.", "url": "https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "image": "https://joelcook.github.io/images/me.jpeg", "author": {"@type": "Person", "@id": "https://joelcook.github.io/#person", "name": "Joel Cook", "url": "https://joelcook.github.io/", "email": "joeltcook93@gmail.com", "sameAs": ["https://www.linkedin.com/in/joelcook1/", "https://github.com/joelcook", "https://x.com/JoelTCook_", "https://huggingface.co/joeltcook"]}}</script>
+
+    <style>
+        :root {
+            --text: #333333;
+            --muted: #9a9a9a;
+            --rule: #b5b5b5;
+            --link: #0000ee;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            color-scheme: light;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: var(--text);
+            font-family: sans-serif;
+            font-size: 20px;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        a {
+            color: var(--link);
+            text-decoration: underline;
+        }
+
+        .wrap {
+            margin: 0 auto;
+            max-width: 760px;
+            padding: 0 28px;
+        }
+
+        .backlink {
+            display: block;
+            font-size: 17px;
+            padding: 30px 0 0;
+        }
+
+        .top-rule {
+            border: 0;
+            border-top: 1px solid var(--rule);
+            margin: 26px 0 0;
+        }
+
+        article {
+            padding: 34px 0 0;
+        }
+
+        h1 {
+            color: #333333;
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.08;
+            margin: 0 0 16px;
+        }
+
+        .standfirst {
+            color: #6f6f6f;
+            font-size: 21px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 1.35;
+            margin: 0 0 16px;
+        }
+
+        .byline {
+            color: #707070;
+            font-size: 17px;
+            font-weight: 400;
+            margin: 0 0 34px;
+        }
+
+        article h2 {
+            color: #333333;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 1.15;
+            margin: 46px 0 16px;
+        }
+
+        article p {
+            margin: 0 0 18px;
+        }
+
+        article ul,
+        article ol {
+            margin: 0 0 18px;
+            padding-left: 28px;
+        }
+
+        article li {
+            margin: 6px 0;
+        }
+
+        code {
+            background: #f2f2f2;
+            border-radius: 3px;
+            font-size: 0.87em;
+            padding: 2px 5px;
+        }
+
+        .end-rule {
+            border: 0;
+            border-top: 1px solid var(--rule);
+            margin: 48px 0 0;
+        }
+
+        .colophon {
+            padding: 30px 0 70px;
+        }
+
+        .colophon p {
+            margin: 0 0 14px;
+        }
+
+        .colophon p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-links {
+            font-weight: 700;
+        }
+
+        .kpis { display: flex; gap: 16px; margin: 28px 0 8px; flex-wrap: wrap; }
+        .kpi { flex: 1 1 180px; border: 1px solid var(--rule); border-radius: 8px; padding: 14px 16px; }
+        .kpi p { margin: 0; }
+        .kpi-value { font-size: 44px; font-weight: 700; line-height: 1.1; color: #2a78d6; }
+        .kpi-label { font-size: 20px; font-weight: 700; }
+        .kpi-detail { font-size: 15px; color: #6b6b6b; margin-top: 4px; }
+        .chart-title { font-size: 16px; color: #6b6b6b; margin: 0 0 6px; }
+        .chart { width: 100%; height: auto; display: block; margin: 0 0 18px; }
+        .chart-label, .chart-value { font-family: sans-serif; font-size: 17px; fill: #333333; }
+        .compare { width: 100%; border-collapse: collapse; font-size: 17px; margin: 8px 0 18px; }
+        .compare th, .compare td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+        .compare th { font-size: 15px; color: #6b6b6b; font-weight: 700; }
+        .compare td.ours { color: #2a78d6; font-weight: 700; }
+        .method { font-size: 15px; color: #6b6b6b; }
+
+        @media (max-width: 720px) {
+            body {
+                font-size: 17px;
+            }
+
+            .wrap {
+                padding: 0 18px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .standfirst {
+                font-size: 18px;
+            }
+
+            article h2 {
+                font-size: 25px;
+                margin-top: 38px;
+            }
+
+            .compare {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <a class="backlink" href="/">← Joel Cook</a>
+        <hr class="top-rule" />
+
+        <article>
+            <h1>7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</h1>
+            <p class="standfirst">A local-first search and verification pipeline built for 15 official state engineering design manuals, measured against a paid cloud RAG baseline across 163 questions.</p>
+            <p class="byline"><time datetime="2026-12-15">15 Dec, 2026</time></p>
+
+<div class="kpis"><div class="kpi"><p class="kpi-value">94.6%</p><p class="kpi-label">accurate</p><p class="kpi-detail">vs. 73.0% paid cloud baseline</p></div><div class="kpi"><p class="kpi-value">1.1%</p><p class="kpi-label">false detail</p><p class="kpi-detail">down from 19.0% on the baseline</p></div><div class="kpi"><p class="kpi-value">$0</p><p class="kpi-label">per text answer</p><p class="kpi-detail">2.9 s median on one RTX 4090</p></div></div>
+
+<h2>Accuracy and hallucinations</h2>
+<p class="chart-title">Overall accuracy (163 cross-graded questions)</p>
+<svg class="chart" viewBox="0 0 700 96" role="img" aria-label="Overall accuracy: paid cloud baseline 73.0%, local pipeline 94.6%"><g><title>Paid cloud baseline: 73.0%</title><text x="0" y="27" class="chart-label" font-weight="400">Cloud RAG baseline</text><rect x="210" y="8" width="270.1" height="28" rx="4" fill="#a3a29b" /><text x="490.1" y="28" class="chart-value" font-weight="400">73.0%</text></g><g><title>Local pipeline: 94.6%</title><text x="0" y="71" class="chart-label" font-weight="700">Local pipeline</text><rect x="210" y="52" width="350.0" height="28" rx="4" fill="#2a78d6" /><text x="570.0" y="72" class="chart-value" font-weight="700">94.6%</text></g></svg>
+
+<p class="chart-title">Error rates, lower is better</p>
+<svg class="chart" viewBox="0 0 700 184" role="img" aria-label="Error rates: false detail 19.0% baseline vs 1.1% local; missing-doc fabrication 37.0% baseline vs 1.9% local"><g><title>False detail (cloud): 19.0%</title><text x="0" y="27" class="chart-label" font-weight="400">False detail: cloud</text><rect x="210" y="8" width="175.8" height="28" rx="4" fill="#a3a29b" /><text x="395.8" y="28" class="chart-value" font-weight="400">19.0%</text></g><g><title>False detail (ours): 1.1%</title><text x="0" y="71" class="chart-label" font-weight="700">False detail: ours</text><rect x="210" y="52" width="10.2" height="28" rx="4" fill="#2a78d6" /><text x="230.2" y="72" class="chart-value" font-weight="700">1.1%</text></g><g><title>Fabrication (cloud): 37.0%</title><text x="0" y="115" class="chart-label" font-weight="400">Fabrication: cloud</text><rect x="210" y="96" width="342.3" height="28" rx="4" fill="#a3a29b" /><text x="562.3" y="116" class="chart-value" font-weight="400">37.0%</text></g><g><title>Fabrication (ours): 1.9%</title><text x="0" y="159" class="chart-label" font-weight="700">Fabrication: ours</text><rect x="210" y="140" width="17.6" height="28" rx="4" fill="#2a78d6" /><text x="237.6" y="160" class="chart-value" font-weight="700">1.9%</text></g></svg>
+
+<h2>Where standard RAG fell apart</h2>
+<p>Engineering design manuals are full of section numbers, revision tables, equations, and CAD diagrams. Standard chunk-and-embed RAG drops exact codes, mixes up editions, guesses arithmetic in prose, and makes up citations when a referenced manual isn’t in the folder.</p>
+
+<table class="compare">
+    <thead>
+        <tr>
+            <th>Category</th>
+            <th>Cloud RAG baseline</th>
+            <th>Local pipeline</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>Overall accuracy</td><td>73.0%</td><td class="ours">94.6%</td></tr>
+        <tr><td>False detail rate</td><td>19.0%</td><td class="ours">1.1%</td></tr>
+        <tr><td>Missing-document fabrication</td><td>37.0%</td><td class="ours">1.9%</td></tr>
+        <tr><td>Out-of-scope questions declined</td><td>79%</td><td class="ours">100%</td></tr>
+        <tr><td>Edition-to-edition manual diffs</td><td>0%</td><td class="ours">100%</td></tr>
+        <tr><td>Deterministic calculations</td><td>38%</td><td class="ours">100%</td></tr>
+        <tr><td>CAD figures &amp; diagrams</td><td>45%</td><td class="ours">81.8%</td></tr>
+        <tr><td>Cost per answer</td><td>$0.018</td><td class="ours">$0 text / ~$0.005 vision</td></tr>
+    </tbody>
+</table>
+
+<h2>How it works</h2>
+<ul>
+    <li><strong>Hybrid search:</strong> Fine-tuned <code>Qwen3-Embedding-0.6B</code> and <code>Qwen3-Reranker-0.6B</code> on manual terminology, then fused dense results with SQLite FTS5 BM25 via reciprocal rank fusion. Exact section numbers and plain-English questions both land near the top.</li>
+    <li><strong>Code for deterministic jobs:</strong> Asking an LLM what changed between two 400-page PDFs is asking for trouble. When a question asks for an edition diff, code diffs the exact sections (100% vs. 0%). When it needs math, code runs the formula (100% vs. 38%).</li>
+    <li><strong>Vision only when a figure is cited:</strong> Plain text questions stay on a local Gemma 4 26B model on one RTX 4090 ($0 per answer, 2.9 s median). Only when a chunk points to a diagram or CAD figure does the pipeline render that PDF page at 150 DPI and send it to a cloud vision model (~$0.005 per answer, 81.8% vs. 45%).</li>
+    <li><strong>Refusal over guessing:</strong> If the retrieved pages do not contain the answer, the pipeline declines instead of filling gaps. Out-of-scope refusal hit 100%, and missing-document fabrication dropped from 37.0% to 1.9%.</li>
+</ul>
+
+<h2>The catch</h2>
+<ul>
+    <li>Dense CAD sheets with tiny callouts still miss roughly 1 in 5 times (81.8%). Those still need an engineer’s eyes.</li>
+    <li>Fine-tuning the 0.6B retriever and reranker takes upfront work for each new domain. The payoff is that small models carry the search load, so you don’t pay frontier API rates on every lookup.</li>
+</ul>
+
+<p class="method"><strong>How I measured.</strong> Corpus: 7,774 pages across 15 official state engineering design manuals. Evaluation: 163 benchmark slots covering factual lookup, edition diffs, calculations, CAD diagrams, missing-document traps, and out-of-scope queries, independently cross-graded against a paid commercial cloud RAG baseline.</p>
+        </article>
+
+        <hr class="end-rule" />
+
+        <section class="colophon">
+            <p><a href="/blog/">More writing</a> · <a href="/feed.xml">RSS</a></p>
+            <p class="contact-links">
+                <a href="mailto:joeltcook93@gmail.com">joeltcook93@gmail.com</a> ·
+                <a href="https://github.com/joelcook" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+        </section>
+    </div>
+</body>
+
+</html>

@@ -10,6 +10,30 @@
         <atom:link href="https://joelcook.github.io/feed.xml" rel="self" type="application/rss+xml" />
         <atom:link href="https://www.linkedin.com/in/joelcook1/" rel="me" />
         <item>
+            <title>Wire bytes: 74% smaller pages, 64% smaller chat streams</title>
+            <link>https://joelcook.github.io/blog/cutting-wire-bytes-by-three-quarters/</link>
+            <description>I cut cold page weight and streaming AI payloads across RiverGuide on Cloudflare Workers and IRSC Learn, without touching model quality.</description>
+            <author>joeltcook93@gmail.com (Joel Cook)</author>
+            <pubDate>Tue, 15 Dec 2026 14:00:00 -0500</pubDate>
+            <guid isPermaLink="true">https://joelcook.github.io/blog/cutting-wire-bytes-by-three-quarters/</guid>
+        </item>
+        <item>
+            <title>7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</title>
+            <link>https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/</link>
+            <description>A local-first search and verification pipeline built for 15 official state engineering design manuals, measured against a paid cloud RAG baseline across 163 questions.</description>
+            <author>joeltcook93@gmail.com (Joel Cook)</author>
+            <pubDate>Tue, 15 Dec 2026 13:00:00 -0500</pubDate>
+            <guid isPermaLink="true">https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/</guid>
+        </item>
+        <item>
+            <title>IRSC Learn: 50 open textbooks, no frontend framework, 196 ms local AI</title>
+            <link>https://joelcook.github.io/blog/irsc-learn-no-framework-one-gpu/</link>
+            <description>A zero-cost course platform built in-house for Indian River State College with plain ASGI Python, PostgreSQL, SQLite FTS5, and an optional local study coach.</description>
+            <author>joeltcook93@gmail.com (Joel Cook)</author>
+            <pubDate>Tue, 15 Dec 2026 12:00:00 -0500</pubDate>
+            <guid isPermaLink="true">https://joelcook.github.io/blog/irsc-learn-no-framework-one-gpu/</guid>
+        </item>
+        <item>
             <title>Search: 48% more accurate, 26% faster, 29% cheaper</title>
             <link>https://joelcook.github.io/blog/embeddings-lost-so-i-trained-one/</link>
             <description>I trained a search model for RiverGuide and measured it against the keyword search it replaced, on 523 real student questions and RiverGuide’s 54-question test.</description>

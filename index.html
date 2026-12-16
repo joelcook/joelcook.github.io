@@ -1008,7 +1008,7 @@
                         <li><strong>Search:</strong> a <a href="/blog/embeddings-lost-so-i-trained-one/">retriever trained in-house</a>, 48% more accurate, 26% faster, and 29% cheaper than keyword search, which stays as fallback.</li>
                         <li><strong>Privacy &amp; guardrails:</strong> <a href="https://github.com/nationaldesignstudio/rampart">Rampart Edge</a> (1.45 MB in-browser) blocks names and ID numbers on the student’s device; server-side guards verify every link and phone number against official records; nothing students type is logged.</li>
                         <li><strong>Interactive workflows:</strong> live course section search, library hours, study room and tutor booking, campus maps, and forms inside the conversation.</li>
-                        <li><strong>Speed &amp; wire bytes:</strong> cut page payloads 63–75% (homepage 745 KB → 190 KB) and streaming SSE chat bytes 64% without touching answer quality.</li>
+                        <li><strong>Speed &amp; wire bytes:</strong> cut page payloads <a href="/blog/cutting-wire-bytes-by-three-quarters/">63–75%</a> (homepage 745 KB → 190 KB) and streaming SSE chat bytes 64% without touching answer quality.</li>
                         <li><strong>Inference &amp; evals:</strong> one setting switches between local Gemma 4 26B on vLLM (RTX 4090 behind a Rust gateway) and cloud APIs; every prompt, tool, or model change is gated by a <a href="/blog/search-the-site-dont-copy-it/">54-question eval suite</a>.</li>
                     </ul>
                     <p><a href="/blog/the-chatbot-that-wasnt-allowed-to-guess/">Version one</a> carries the 9,000+ chats a week on Microsoft Copilot Studio, with a source-cited wiki for explanations and a database for dates and dollar amounts.</p>
@@ -1023,7 +1023,7 @@
                     <p>An AI-native, zero-cost course platform launching with Introduction to Humanities (HUM 1020), replacing textbook paywalls and LMS bloat with one fast workspace.</p>
                     <ul>
                         <li><strong>Stack:</strong> framework-free ASGI Python (uvicorn, asyncpg), PostgreSQL, SQLite FTS5 catalog search, and plain ES modules with zero frontend framework bundle.</li>
-                        <li><strong>Performance:</strong> cut cold page loads 76% (3.89 MB → 931 KB) and warm visits 75% via Brotli/Zstd, AVIF/WebP negotiation, subsetted variable fonts, and ETags; cut coaching SSE bytes 62%.</li>
+                        <li><strong>Performance:</strong> cut cold page loads <a href="/blog/cutting-wire-bytes-by-three-quarters/">76%</a> (3.89 MB → 931 KB) and warm visits 75% via Brotli/Zstd, AVIF/WebP negotiation, subsetted variable fonts, and ETags; cut coaching SSE bytes 62% (<a href="/blog/irsc-learn-no-framework-one-gpu/">write-up</a>).</li>
                         <li><strong>Optional study coach:</strong> grounded in course readings on local Gemma 4 26B / vLLM (~200 ms first token; 150/150 concurrent requests passing at 196 ms p95 TTFT on one RTX 4090), with a one-click student opt-out, a copyright firewall keeping library reserves out of AI, and 100% human grading.</li>
                         <li><strong>Access &amp; security:</strong> ADA Title II reading controls, section PDF/EPUB exports, read-only faculty MCP server, and post-quantum TLS 1.3.</li>
                     </ul>
@@ -1031,9 +1031,9 @@
                 </div>
 
                 <div class="project">
-                    <img src="images/thumb-engineering-rag.jpg" width="240" height="240" alt="" />
+                    <a href="/blog/engineering-manuals-on-one-gpu/"><img src="images/thumb-engineering-rag.jpg" width="240" height="240" alt="" /></a>
                     <div class="project-text">
-                    <p class="project-name"><strong>Engineering manual RAG benchmark</strong></p>
+                    <p class="project-name"><strong><a href="/blog/engineering-manuals-on-one-gpu/">Engineering manual RAG benchmark</a></strong></p>
                     <p class="project-stats"><strong>94.6%</strong> accuracy vs 73% baseline · <strong>1.1%</strong> false detail vs 19% · <strong>7,774</strong> pages</p>
                     <p>A local-first retrieval and verification pipeline built for 15 official state engineering design manuals and evaluated against a paid cloud RAG baseline across 163 independently cross-graded questions.</p>
                     <ul>
@@ -1238,6 +1238,9 @@
             <div class="writing">
             <h2 class="section-heading" id="writing-title"><a href="/blog/">writing</a></h2>
             <ul>
+                <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/cutting-wire-bytes-by-three-quarters/">Wire bytes: 74% smaller pages, 64% smaller chat streams</a></li>
+                <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/engineering-manuals-on-one-gpu/">7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</a></li>
+                <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/irsc-learn-no-framework-one-gpu/">IRSC Learn: 50 open textbooks, no frontend framework, 196 ms local AI</a></li>
                 <li><time datetime="2026-10-24">Oct 2026</time> <a href="/blog/embeddings-lost-so-i-trained-one/">Search: 48% more accurate, 26% faster, 29% cheaper</a></li>
                 <li><time datetime="2026-10-21">Oct 2026</time> <a href="/blog/search-the-site-dont-copy-it/">RiverGuide 2 searches the college’s own 2,389 pages</a></li>
                 <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">946,091 document records sorted in-house, not by a $600,000 contract</a></li>

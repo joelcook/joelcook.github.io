@@ -10,7 +10,19 @@
     </url>
     <url>
         <loc>https://joelcook.github.io/blog/</loc>
-        <lastmod>2026-10-21</lastmod>
+        <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+        <loc>https://joelcook.github.io/blog/cutting-wire-bytes-by-three-quarters/</loc>
+        <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+        <loc>https://joelcook.github.io/blog/engineering-manuals-on-one-gpu/</loc>
+        <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+        <loc>https://joelcook.github.io/blog/irsc-learn-no-framework-one-gpu/</loc>
+        <lastmod>2026-12-15</lastmod>
     </url>
     <url>
         <loc>https://joelcook.github.io/blog/embeddings-lost-so-i-trained-one/</loc>
