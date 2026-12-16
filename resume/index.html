@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joel Cook — Resume | Applied AI &amp; Systems Engineer</title>
+    <meta name="description" content="One-page resume for Joel Cook, Applied AI &amp; Systems Engineer specializing in private AI, fine-tuned retrieval, Cloudflare Workers, vLLM, and fast web software." />
+    <link rel="canonical" href="https://joelcook.github.io/resume/" />
+
+    <style>
+        :root {
+            --ink: #1a1a1a;
+            --text: #2c2c2c;
+            --muted: #595959;
+            --accent: #1f4e99;
+            --rule: #d4d7dc;
+            --paper: #ffffff;
+            --canvas: #f2f3f5;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            color-scheme: light;
+        }
+
+        body {
+            margin: 0;
+            background: var(--canvas);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 13.5px;
+            line-height: 1.38;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .toolbar {
+            align-items: center;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: space-between;
+            margin: 18px auto 12px;
+            max-width: 816px;
+            padding: 0 12px;
+        }
+
+        .toolbar-back {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .toolbar-back:hover {
+            color: var(--ink);
+        }
+
+        .toolbar-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn {
+            align-items: center;
+            background: #222222;
+            border: 1.5px solid #222222;
+            border-radius: 999px;
+            color: #ffffff;
+            cursor: pointer;
+            display: inline-flex;
+            font: inherit;
+            font-size: 13.5px;
+            font-weight: 500;
+            gap: 6px;
+            padding: 7px 15px;
+            text-decoration: none;
+            transition: background-color 140ms ease, color 140ms ease;
+        }
+
+        .btn:hover {
+            background: #000000;
+            border-color: #000000;
+            text-decoration: none;
+        }
+
+        .btn-secondary {
+            background: #ffffff;
+            color: #222222;
+        }
+
+        .btn-secondary:hover {
+            background: #222222;
+            color: #ffffff;
+        }
+
+        .page {
+            background: var(--paper);
+            border: 1px solid #e1e3e8;
+            border-radius: 4px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            margin: 0 auto 36px;
+            max-width: 816px;
+            padding: 34px 42px 32px;
+        }
+
+        .resume-header {
+            border-bottom: 1.5px solid var(--ink);
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+        }
+
+        .header-top {
+            align-items: baseline;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            justify-content: space-between;
+        }
+
+        h1 {
+            color: var(--ink);
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+            margin: 0;
+        }
+
+        .headline {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .contact {
+            color: var(--muted);
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 11.8px;
+            gap: 2px 8px;
+            margin-top: 5px;
+        }
+
+        .contact a {
+            color: var(--text);
+        }
+
+        .sep {
+            color: #b0b5bd;
+            user-select: none;
+        }
+
+        .summary {
+            color: var(--text);
+            font-size: 12.2px;
+            line-height: 1.38;
+            margin: 0 0 11px;
+        }
+
+        section {
+            margin-bottom: 11px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            border-bottom: 1px solid var(--rule);
+            color: var(--ink);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            margin: 0 0 6px;
+            padding-bottom: 2px;
+            text-transform: uppercase;
+        }
+
+        .role {
+            margin-bottom: 8px;
+        }
+
+        .role:last-child {
+            margin-bottom: 0;
+        }
+
+        .role-head {
+            align-items: baseline;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 12px;
+            justify-content: space-between;
+            margin-bottom: 2px;
+        }
+
+        .role-title {
+            color: var(--ink);
+            font-size: 12.8px;
+            font-weight: 700;
+        }
+
+        .role-org {
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .role-dates {
+            color: var(--muted);
+            font-size: 11.5px;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        ul {
+            margin: 2px 0 0;
+            padding-left: 16px;
+        }
+
+        li {
+            font-size: 12px;
+            line-height: 1.35;
+            margin-bottom: 3px;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        .stat {
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        code {
+            font-family: inherit;
+            font-weight: 500;
+        }
+
+        .skills-grid {
+            display: grid;
+            gap: 3px 10px;
+            grid-template-columns: 98px minmax(0, 1fr);
+            font-size: 11.4px;
+            line-height: 1.32;
+        }
+
+        .skill-cat {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        @media (max-width: 680px) {
+            .page {
+                border: 0;
+                border-radius: 0;
+                box-shadow: none;
+                margin-bottom: 0;
+                padding: 20px 16px 28px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 2px;
+            }
+
+            .skill-cat {
+                margin-top: 5px;
+            }
+
+            .skill-cat:first-child {
+                margin-top: 0;
+            }
+
+            .sep {
+                display: none;
+            }
+
+            .contact {
+                gap: 4px 12px;
+            }
+        }
+
+        @page {
+            size: letter;
+            margin: 0.36in 0.44in;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                font-size: 11px;
+                line-height: 1.32;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .page {
+                border: 0;
+                border-radius: 0;
+                box-shadow: none;
+                margin: 0;
+                max-width: none;
+                padding: 0;
+            }
+
+            .resume-header {
+                margin-bottom: 8px;
+                padding-bottom: 6px;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            .headline {
+                font-size: 12px;
+            }
+
+            .contact {
+                font-size: 11px;
+                margin-top: 4px;
+            }
+
+            .summary {
+                font-size: 11.3px;
+                line-height: 1.33;
+                margin-bottom: 9px;
+            }
+
+            section {
+                margin-bottom: 9px;
+            }
+
+            h2 {
+                font-size: 10.2px;
+                margin-bottom: 5px;
+            }
+
+            .role {
+                margin-bottom: 6.5px;
+            }
+
+            .role-title {
+                font-size: 11.9px;
+            }
+
+            .role-dates {
+                font-size: 10.8px;
+            }
+
+            li {
+                font-size: 11.15px;
+                line-height: 1.31;
+                margin-bottom: 2.5px;
+            }
+
+            .skills-grid {
+                font-size: 10.9px;
+                gap: 2.5px 10px;
+                line-height: 1.3;
+            }
+
+            a {
+                color: var(--accent);
+            }
+
+            .contact a {
+                color: var(--text);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="toolbar" aria-label="Resume actions">
+        <a class="toolbar-back" href="/">&larr; joelcook.github.io</a>
+        <div class="toolbar-actions">
+            <a class="btn" href="/joel-cook-resume.pdf" download="Joel-Cook-Resume.pdf">Download PDF</a>
+            <button class="btn btn-secondary" type="button" onclick="window.print()">Print</button>
+        </div>
+    </nav>
+
+    <main class="page">
+        <header class="resume-header">
+            <div class="header-top">
+                <h1>Joel Cook</h1>
+                <p class="headline">Applied AI &amp; Systems Engineer &mdash; Private AI, Search, and Fast Web Software</p>
+            </div>
+            <div class="contact">
+                <span>Florida</span>
+                <span class="sep">&middot;</span>
+                <a href="mailto:joeltcook93@gmail.com">joeltcook93@gmail.com</a>
+                <span class="sep">&middot;</span>
+                <a href="https://joelcook.github.io/">joelcook.github.io</a>
+                <span class="sep">&middot;</span>
+                <a href="https://github.com/joelcook">github.com/joelcook</a>
+                <span class="sep">&middot;</span>
+                <a href="https://huggingface.co/joeltcook">huggingface.co/joeltcook</a>
+                <span class="sep">&middot;</span>
+                <a href="https://www.linkedin.com/in/joelcook1/">linkedin.com/in/joelcook1</a>
+            </div>
+        </header>
+
+        <p class="summary">
+            Applied AI and systems engineer with 8+ years shipping production software across regulated industries. Builds fine-tuned retrieval and reranking pipelines, local LLM inference on vLLM, Cloudflare Workers edge applications, and low-dependency web backends &mdash; cutting <span class="stat">$600k+</span> in vendor costs while maintaining strict privacy, accessibility, and evaluation standards.
+        </p>
+
+        <section aria-labelledby="exp-heading">
+            <h2 id="exp-heading">Experience</h2>
+
+            <article class="role">
+                <div class="role-head">
+                    <div class="role-title">AI Architect <span class="role-org">&middot; Indian River State College</span></div>
+                    <div class="role-dates">2025 &ndash; Present</div>
+                </div>
+                <ul>
+                    <li><strong>RiverGuide (<a href="https://chat.riverboard.org">chat.riverboard.org</a>):</strong> Built the college’s AI advisor on Cloudflare Workers/D1/KV (<span class="stat">9,000+</span> weekly chats on v1; <span class="stat">$47k/yr</span> saved). Fine-tuned an in-house <code>Qwen3-Embedding-0.6B</code> retriever (<span class="stat">+48%</span> accuracy, 26% faster, 29% cheaper than keyword search), added in-browser PII stripping via Rampart Edge (1.45 MB), server-side link/phone guards, live campus tools, local Gemma 4 26B on vLLM (Rust gateway), and a 54-question eval gate. Cut page wire bytes <span class="stat">63&ndash;75%</span> (homepage 745 KB &rarr; 190 KB) and SSE bytes <span class="stat">64%</span>.</li>
+                    <li><strong>IRSC Learn (<a href="https://learn.riverboard.org/how-it-works">learn.riverboard.org</a>):</strong> Built an AI-native course platform (<span class="stat">50</span> open textbooks, launching HUM 1020) in framework-free ASGI Python (uvicorn, asyncpg), PostgreSQL, SQLite FTS5, and plain ES modules. Cut cold page loads <span class="stat">76%</span> (3.89 MB &rarr; 931 KB) and coaching SSE bytes <span class="stat">62%</span>. Local Gemma 4 26B study coach streams at <span class="stat">~200 ms</span> first token (150/150 concurrent requests passing at 196 ms p95 TTFT on one RTX 4090) with a student opt-out, copyright firewall, ADA Title II controls, read-only faculty MCP server, and post-quantum TLS 1.3.</li>
+                    <li><strong>Data Migration &amp; Public Web (<a href="https://www.irsc.edu/">irsc.edu</a>):</strong> Built a PII-masked, audited document classifier moving <span class="stat">946,091</span> records from Workday into Banner in-house (avoiding a <span class="stat">$600k</span> consultant quote) and rebuilt <code>irsc.edu</code> (<span class="stat">250k</span> monthly visitors), cutting hosting costs <span class="stat">84%</span> ($50k &rarr; $8k/yr).</li>
+                </ul>
+            </article>
+
+            <article class="role">
+                <div class="role-head">
+                    <div class="role-title">Independent Software Engineer <span class="role-org">&middot; with Iconix Inc.</span></div>
+                    <div class="role-dates">2023 &ndash; Present</div>
+                </div>
+                <ul>
+                    <li>Engineered backend services and AWS infrastructure (Elastic Beanstalk, EC2, load balancing, relational databases, S3, Auth0) for <span class="stat">15</span> high-visibility vehicle launch sites across Stellantis brands (Jeep, Ram, Dodge, Fiat, Fiat &times; Giorgio Armani).</li>
+                </ul>
+            </article>
+
+            <article class="role">
+                <div class="role-head">
+                    <div class="role-title">Software Engineer <span class="role-org">&middot; Modea</span></div>
+                    <div class="role-dates">2022 &ndash; 2024</div>
+                </div>
+                <ul>
+                    <li>Shipped Ballad Health’s HIPAA-compliant iOS and Android patient app (<span class="stat">4.6</span> App Store stars), natively embedding and bridging Epic’s MyChart SDK into React Native for appointments, billing, and lab results.</li>
+                </ul>
+            </article>
+
+            <article class="role">
+                <div class="role-head">
+                    <div class="role-title">Software Engineer <span class="role-org">&middot; FloSports</span></div>
+                    <div class="role-dates">2019 &ndash; 2022</div>
+                </div>
+                <ul>
+                    <li>Built the real-time live stats engine and on-screen broadcast graphics pipeline on Google Cloud powering <span class="stat">thousands</span> of live games and streaming real-time scores across web and mobile apps to <span class="stat">millions</span> of sports fans.</li>
+                </ul>
+            </article>
+
+            <article class="role">
+                <div class="role-head">
+                    <div class="role-title">Mobile Application Developer <span class="role-org">&middot; FanHero</span></div>
+                    <div class="role-dates">2018 &ndash; 2019</div>
+                </div>
+                <ul>
+                    <li>Advanced from intern to developer; built and launched Orlando City SC’s official LionNation app (Flutter + Elixir backend) to <span class="stat">15k+</span> downloads with team news, ticketing, and live streaming.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section aria-labelledby="proj-heading">
+            <h2 id="proj-heading">Selected Projects &amp; Benchmarks</h2>
+            <ul>
+                <li><strong>Engineering Manual RAG Benchmark (7,774 pages &middot; 15 state design manuals):</strong> Local-first hybrid retrieval (fine-tuned <code>Qwen3-Embedding-0.6B</code> + <code>Qwen3-Reranker-0.6B</code> + SQLite FTS5 RRF), deterministic edition diffing (<span class="stat">100%</span> vs 0%), deterministic calculation verification (<span class="stat">100%</span> vs 38%), and on-demand 150 DPI PDF rendering for CAD figures (<span class="stat">81.8%</span> vs 45%). Reached <span class="stat">94.6%</span> accuracy vs 73.0% paid cloud baseline across 163 independently cross-graded questions, <span class="stat">1.1%</span> false detail (vs 19.0%), <span class="stat">1.9%</span> missing-doc fabrication (vs 37.0%), and <span class="stat">100%</span> out-of-scope refusal ($0 local Gemma 4 26B text at 2.9 s median / ~$0.005 vision vs $0.018 baseline).</li>
+                <li><strong>RiverGuide Retriever (<a href="https://huggingface.co/joeltcook/riverguide-retriever-full">Hugging Face</a>):</strong> Open-weights fine-tuned <code>Qwen3-Embedding-0.6B</code> retriever (<span class="stat">88%</span> real questions answered vs 59%; <span class="stat">902/942</span> unseen pages found vs 631; ~15 ms GPU search).</li>
+                <li><strong>Bento &amp; RiverBoard (<a href="https://github.com/joelcook/bento">github.com/joelcook/bento</a> &middot; <a href="https://riverboard.org">riverboard.org</a>):</strong> Single-file native C text editor shipping both a raylib GUI and VT100 terminal build (7-language highlighting), plus a zero-dependency Python/SQLite team tracker with MCP server integration.</li>
+                <li><strong>Swell Sign (<a href="https://github.com/joelcook/swellsign">github.com/joelcook/swellsign</a>):</strong> Lo-fi LED hardware sign streaming live NOAA ocean buoy swell telemetry.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-cat">AI &amp; Search</div>
+                <div>vLLM, local LLM serving (Gemma, Qwen), embedding &amp; reranker fine-tuning, hybrid RAG (SQLite FTS5 + dense + RRF), eval harnesses, MCP servers, in-browser ONNX PII filtering (Rampart Edge)</div>
+
+                <div class="skill-cat">Edge &amp; Cloud</div>
+                <div>Cloudflare Workers, D1, KV, AWS (EC2, Elastic Beanstalk, RDS, S3, ALB), Google Cloud, PostgreSQL, SQLite, Linux / systemd, Auth0, post-quantum TLS 1.3, Brotli / Zstd / AVIF optimization</div>
+
+                <div class="skill-cat">Languages &amp; UI</div>
+                <div>Python (ASGI, uvicorn, asyncpg), TypeScript / JavaScript (vanilla ES modules), Rust, C, SQL, PHP, Elixir, React Native, Flutter, HTML/CSS, SSE streaming optimization</div>
+
+                <div class="skill-cat">Domains</div>
+                <div>Privacy-preserving AI, HIPAA &amp; Epic MyChart, ADA Title II accessibility, data migrations, real-time sports &amp; telemetry pipelines</div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
