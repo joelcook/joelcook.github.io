@@ -7,7 +7,7 @@
 
     <title>Joel Cook | Applied AI &amp; Systems Engineer</title>
     <meta name="title" content="Joel Cook | Applied AI &amp; Systems Engineer" />
-    <meta name="description" content="Joel Cook is an applied AI and systems engineer building private AI systems, custom retrieval models, and fast web software across regulated industries, cutting over $600k in vendor costs." />
+    <meta name="description" content="Joel Cook builds private AI, custom search models, and fast web software that replace expensive vendor stacks. $600k+ in vendor costs cut across production systems." />
     <meta name="keywords" content="Joel Cook, Applied AI Engineer, Systems Engineer, Cloudflare Workers, vLLM, RAG, fine-tuned retrieval, MCP, AI evals, privacy, HIPAA, PostgreSQL, SQLite, Python, Rust, C, AWS" />
     <meta name="author" content="Joel Cook" />
     <link rel="canonical" href="https://joelcook.github.io/" />
@@ -23,7 +23,7 @@
     <meta property="og:site_name" content="Joel Cook" />
     <meta property="og:url" content="https://joelcook.github.io/" />
     <meta property="og:title" content="Joel Cook | Applied AI &amp; Systems Engineer" />
-    <meta property="og:description" content="Joel Cook is an applied AI and systems engineer building private AI systems, custom retrieval models, and fast web software across regulated industries, cutting over $600k in vendor costs." />
+    <meta property="og:description" content="Joel Cook builds private AI, custom search models, and fast web software that replace expensive vendor stacks. $600k+ in vendor costs cut across production systems." />
     <meta property="og:image" content="https://joelcook.github.io/images/me.jpeg" />
     <meta property="og:image:alt" content="Joel Cook" />
     <meta property="profile:first_name" content="Joel" />
@@ -33,20 +33,23 @@
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:url" content="https://joelcook.github.io/" />
     <meta name="twitter:title" content="Joel Cook | Applied AI &amp; Systems Engineer" />
-    <meta name="twitter:description" content="Joel Cook is an applied AI and systems engineer building private AI systems, custom retrieval models, and fast web software across regulated industries, cutting over $600k in vendor costs." />
+    <meta name="twitter:description" content="Joel Cook builds private AI, custom search models, and fast web software that replace expensive vendor stacks. $600k+ in vendor costs cut across production systems." />
     <meta name="twitter:image" content="https://joelcook.github.io/images/me.jpeg" />
     <meta name="twitter:site" content="@JoelTCook_" />
     <meta name="twitter:creator" content="@JoelTCook_" />
 
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "@id": "https://joelcook.github.io/#person", "name": "Joel Cook", "url": "https://joelcook.github.io/", "image": "https://joelcook.github.io/images/me.jpeg", "jobTitle": "Applied AI & Systems Engineer", "worksFor": {"@type": "CollegeOrUniversity", "name": "Indian River State College", "url": "https://www.irsc.edu/"}, "description": "Joel Cook is an applied AI and systems engineer building private AI systems, custom retrieval models, and fast web software across regulated industries, cutting over $600k in vendor costs.", "email": "joeltcook93@gmail.com", "contactPoint": {"@type": "ContactPoint", "contactType": "professional", "email": "joeltcook93@gmail.com", "url": "https://www.linkedin.com/in/joelcook1/"}, "sameAs": ["https://github.com/joelcook", "https://www.linkedin.com/in/joelcook1/", "https://x.com/JoelTCook_", "https://huggingface.co/joeltcook"], "knowsAbout": ["Applied AI", "Systems engineering", "Cloudflare Workers, D1, and KV", "vLLM and local LLM inference", "Fine-tuned retrieval and reranking", "Retrieval-augmented generation", "Model Context Protocol", "AI evaluation", "Privacy-preserving AI", "Web performance optimization", "HIPAA", "Epic MyChart", "PostgreSQL and SQLite", "Python", "Rust", "C", "AWS", "iOS and Android development"]}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "@id": "https://joelcook.github.io/#person", "name": "Joel Cook", "url": "https://joelcook.github.io/", "image": "https://joelcook.github.io/images/me.jpeg", "jobTitle": "Applied AI & Systems Engineer", "worksFor": {"@type": "CollegeOrUniversity", "name": "Indian River State College", "url": "https://www.irsc.edu/"}, "description": "Joel Cook builds private AI, custom search models, and fast web software that replace expensive vendor stacks. $600k+ in vendor costs cut across production systems.", "email": "joeltcook93@gmail.com", "contactPoint": {"@type": "ContactPoint", "contactType": "professional", "email": "joeltcook93@gmail.com", "url": "https://www.linkedin.com/in/joelcook1/"}, "sameAs": ["https://github.com/joelcook", "https://www.linkedin.com/in/joelcook1/", "https://x.com/JoelTCook_", "https://huggingface.co/joeltcook"], "knowsAbout": ["Applied AI", "Systems engineering", "Cloudflare Workers, D1, and KV", "vLLM and local LLM inference", "Fine-tuned retrieval and reranking", "Retrieval-augmented generation", "Model Context Protocol", "AI evaluation", "Privacy-preserving AI", "Web performance optimization", "HIPAA", "Epic MyChart", "PostgreSQL and SQLite", "Python", "Rust", "C", "AWS", "iOS and Android development"]}}</script>
 
     <style>
         :root {
-            --text: #333333;
-            --muted: #9a9a9a;
-            --rule: #b5b5b5;
-            --rail: #d2d2d2;
-            --link: #0000ee;
+            --ink: #181a1f;
+            --text: #2d3138;
+            --muted: #616874;
+            --rule: #e2e5ea;
+            --rule-strong: #c8cdd6;
+            --surface: #f7f8fa;
+            --accent: #2a78d6;
+            --link: #1c5db5;
         }
 
         * {
@@ -61,9 +64,9 @@
             margin: 0;
             background: #ffffff;
             color: var(--text);
-            font-family: sans-serif;
-            font-size: 16px;
-            line-height: 1.4;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 16.5px;
+            line-height: 1.52;
             -webkit-font-smoothing: antialiased;
             text-rendering: optimizeLegibility;
         }
@@ -71,1334 +74,726 @@
         a {
             color: var(--link);
             text-decoration: underline;
+            text-decoration-color: rgba(28, 93, 181, 0.35);
+            text-underline-offset: 2.5px;
+            transition: color 120ms ease, text-decoration-color 120ms ease;
         }
 
-        .masthead {
+        a:hover,
+        a:focus-visible {
+            color: #103e80;
+            text-decoration-color: currentColor;
+        }
+
+        .wrap {
+            margin: 0 auto;
+            max-width: 820px;
+            padding: 44px 24px 80px;
+        }
+
+        /* Header */
+        .hero-top {
             align-items: center;
             display: flex;
-            gap: 20px;
-            justify-content: center;
-            margin: 0 auto;
-            max-width: 970px;
-            padding: 20px 15px 10px;
+            gap: 18px;
+            margin-bottom: 22px;
         }
 
         .portrait {
-            aspect-ratio: 1;
             border-radius: 50%;
             display: block;
-            flex: 0 0 240px;
-            height: 240px;
+            flex: 0 0 84px;
+            height: 84px;
             object-fit: cover;
-            width: 240px;
+            width: 84px;
+            border: 1px solid var(--rule);
         }
 
-        .intro {
+        .identity {
             min-width: 0;
-            padding-top: 40px;
         }
 
         h1 {
-            color: #333333;
-            font-size: 34px;
-            font-weight: 400;
+            color: var(--ink);
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.025em;
             line-height: 1.1;
-            margin: 0 0 5px;
+            margin: 0 0 4px;
         }
 
-        .tagline {
-            color: #555555;
-            font-size: 18px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: 1.3;
-            margin: 0 0 12px;
-            max-width: 490px;
+        .role-line {
+            color: var(--muted);
+            font-size: 15.5px;
+            margin: 0;
         }
 
-        .socials {
+        .thesis {
+            color: var(--ink);
+            font-size: 26px;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.24;
+            margin: 0 0 18px;
+            max-width: 720px;
+        }
+
+        .actions {
             align-items: center;
             display: flex;
             flex-wrap: wrap;
-            gap: 7px;
+            gap: 8px 14px;
+            margin-bottom: 28px;
         }
 
-        .resume-links {
-            display: inline-flex;
-            gap: 7px;
-        }
-
-        .socials a {
+        .btn {
             align-items: center;
-            background: #333333;
-            border-radius: 50%;
+            background: var(--ink);
+            border: 1.5px solid var(--ink);
+            border-radius: 7px;
             color: #ffffff;
             display: inline-flex;
-            font-size: 22px;
-            height: 40px;
-            justify-content: center;
-            text-decoration: none;
-            transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms ease;
-            width: 40px;
-        }
-
-        .socials a.pill {
-            border-radius: 999px;
-            font-size: 15px;
-            font-weight: 500;
+            font-size: 14.5px;
+            font-weight: 600;
             gap: 6px;
-            padding: 0 15px;
-            width: auto;
+            padding: 7px 14px;
+            text-decoration: none;
+            transition: background-color 140ms ease, color 140ms ease;
         }
 
-        .socials a.pill svg {
-            height: 16px;
-            width: 16px;
-        }
-
-        .socials a.pill-outline {
-            background: #ffffff;
-            border: 1.5px solid #333333;
-            color: #333333;
-            padding: 0 13px;
-        }
-
-        .socials a.pill-outline:hover,
-        .socials a.pill-outline:focus-visible {
-            background: #333333;
+        .btn:hover,
+        .btn:focus-visible {
+            background: #000000;
+            border-color: #000000;
             color: #ffffff;
         }
 
-        .socials svg {
-            display: block;
-            height: 24px;
-            width: 24px;
-        }
-
-        .socials svg.x-logo {
-            height: 18px;
-            width: 18px;
-        }
-
-        .socials a:hover,
-        .socials a:focus-visible {
-            background: #000000;
-            transform: translateY(-1px);
-        }
-
-        .socials svg.li-logo {
-            height: 20px;
-            width: 20px;
-        }
-
-        .top-rule,
-        .section-rule {
-            background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
-            border: 0;
-            height: 1px;
-            margin: 20px auto;
-            max-width: 940px;
-            padding: 0;
-        }
-
-        .section-heading {
-            color: #333333;
-            font-size: 36px;
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 0 0 18px;
-        }
-
-        .section-heading a {
-            color: #333333;
-            text-decoration: none;
-        }
-
-        .section-heading a:hover,
-        .section-heading a:focus-visible {
-            text-decoration: underline;
-            text-decoration-color: var(--rail);
-            text-underline-offset: 6px;
-        }
-
-        .featured-post {
-            margin: 0 auto;
-            max-width: 970px;
-            padding: 0 15px 10px;
-        }
-
-        .featured-label {
-            color: #bbbbbb;
-            font-size: 14px;
-            font-weight: 400;
-            margin: 0 0 6px;
-        }
-
-        .featured-title {
-            font-size: 24px;
-            font-weight: 400;
-            line-height: 1.2;
-            margin: 0 0 8px;
-            max-width: 810px;
-        }
-
-        .featured-title a {
-            color: #333333;
-            text-decoration: none;
-        }
-
-        .featured-title a:hover,
-        .featured-title a:focus-visible {
-            text-decoration: underline;
-            text-decoration-color: var(--rail);
-            text-underline-offset: 5px;
-        }
-
-        .featured-title .arrow {
-            color: #c9c9c9;
-            display: inline-block;
-            transition: transform 160ms ease, color 160ms ease;
-        }
-
-        .featured-title a:hover .arrow,
-        .featured-title a:focus-visible .arrow {
-            color: #333333;
-            transform: translateX(4px);
-        }
-
-        .featured-blurb {
-            color: #6f6f6f;
-            margin: 0;
-            max-width: 830px;
-        }
-
-        .timeline {
-            margin: 34px auto 0;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .timeline-item {
-            display: grid;
-            grid-template-columns: 78px 22px 80px minmax(0, 1fr);
-            column-gap: 10px;
-            min-height: 100px;
-        }
-
-        .date {
-            color: #bbbbbb;
-            font-size: 14px;
-            font-weight: 400;
-            line-height: 1.2;
-            padding-top: 2px;
-            text-align: right;
-            white-space: nowrap;
-        }
-
-        .rail {
-            position: relative;
-        }
-
-        .rail::before {
-            background: var(--rail);
-            bottom: -1px;
-            content: "";
-            left: 11px;
-            position: absolute;
-            top: 0;
-            width: 2px;
-        }
-
-        .timeline-item:last-child .rail::before {
-            bottom: 32px;
-        }
-
-        .rail::after {
-            background: #cfcfcf;
-            border-radius: 50%;
-            content: "";
-            height: 11px;
-            left: 6.5px;
-            position: absolute;
-            top: 6px;
-            width: 11px;
-        }
-
-        .mark {
-            align-items: flex-start;
-            display: flex;
-            justify-content: center;
-            padding-top: 2px;
-        }
-
-        .logo-tile {
-            align-items: center;
+        .btn-outline {
             background: #ffffff;
-            border-radius: 5px;
-            display: flex;
-            height: 72px;
-            justify-content: center;
-            overflow: hidden;
-            width: 72px;
+            border-color: var(--rule-strong);
+            color: var(--ink);
         }
 
-        .logo-tile img {
-            display: block;
-            max-height: 72px;
-            max-width: 72px;
-            object-fit: contain;
+        .btn-outline:hover,
+        .btn-outline:focus-visible {
+            background: var(--surface);
+            border-color: var(--ink);
+            color: var(--ink);
         }
 
-        .logo-tile.text-mark {
-            border: 1px solid #d9d9d9;
-            color: #333333;
-            font-size: 18px;
-            font-weight: 400;
-        }
-
-        .body {
-            font-size: 17px;
-            padding: 0 0 20px;
-        }
-
-        .body p {
-            margin: 0 0 14px;
-            max-width: 810px;
-        }
-
-        .body p:last-child {
-            margin-bottom: 0;
-        }
-
-        .timeline-list {
-            margin: -4px 0 14px;
-            max-width: 810px;
-            padding-left: 24px;
-        }
-
-        .timeline-list li {
-            margin: 2px 0;
-        }
-
-        .bio-heading {
-            color: #333333;
-            font-size: 36px;
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 34px auto 20px;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .bio-copy {
-            margin: 0 auto 54px;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .bio-copy p {
-            margin: 0 0 12px;
-            max-width: 830px;
-        }
-
-        .bio-copy p:last-child {
-            margin-bottom: 0;
-        }
-
-        .bio-copy ul {
-            margin: 10px 0 0;
-            max-width: 830px;
-            padding-left: 22px;
-        }
-
-        .bio-copy li + li {
-            margin-top: 6px;
-        }
-
-        .featured-projects {
-            margin: 0 auto 56px;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .featured-projects h2 {
-            color: #333333;
-            font-size: 36px;
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 0 0 24px;
-        }
-
-        .featured-projects p {
-            margin: 0 0 16px;
-            max-width: 830px;
-        }
-
-        .featured-projects ul {
-            list-style-position: outside;
-            margin: 0;
-            max-width: 830px;
-            padding-left: 26px;
-        }
-
-        .logo-jacket {
-            margin: 0 auto 70px;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .logo-jacket h2 {
-            color: #333333;
-            font-size: 36px;
-            font-weight: 400;
-            line-height: 1.1;
-            margin: 0 0 24px;
-        }
-
-        .jacket-grid {
+        .action-links {
             align-items: center;
-            display: grid;
-            gap: 30px 24px;
-            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-            justify-items: center;
-            max-width: 940px;
+            color: var(--muted);
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 14.5px;
+            gap: 6px 14px;
         }
 
-        .jacket-grid a {
-            display: block;
+        .action-links a {
+            color: var(--muted);
             text-decoration: none;
+            font-weight: 500;
         }
 
-        .jacket-grid img {
-            display: block;
-            height: auto;
-            max-width: 100%;
+        .action-links a:hover,
+        .action-links a:focus-visible {
+            color: var(--ink);
+            text-decoration: underline;
         }
 
-        @media (max-width: 720px) {
-            .masthead {
-                align-items: center;
-                flex-direction: column;
-                gap: 14px;
-                padding: 20px 15px 10px;
-                text-align: center;
-            }
-
-            .top-rule,
-            .section-rule {
-                margin: 20px 15px;
-                max-width: none;
-            }
-
-            .portrait {
-                flex-basis: 180px;
-                height: 180px;
-                width: 180px;
-            }
-
-            .intro {
-                padding-top: 0;
-            }
-
-            h1 {
-                font-size: 30px;
-            }
-
-            .tagline {
-                font-size: 17px;
-                max-width: calc(100vw - 40px);
-            }
-
-            .socials {
-                justify-content: center;
-            }
-
-            .section-heading {
-                font-size: 28px;
-                margin-bottom: 14px;
-            }
-
-            .featured-post {
-                padding: 0 15px 10px;
-            }
-
-            .featured-title {
-                font-size: 21px;
-            }
-
-            .timeline {
-                padding: 0 15px;
-            }
-
-            .timeline-item {
-                column-gap: 10px;
-                grid-template-columns: 60px 18px 56px minmax(0, 1fr);
-                min-height: 92px;
-            }
-
-            .date {
-                font-size: 13px;
-                white-space: normal;
-            }
-
-            .rail::before {
-                left: 8px;
-            }
-
-            .rail::after {
-                height: 10px;
-                left: 4px;
-                width: 10px;
-            }
-
-            .mark {
-                padding-top: 2px;
-            }
-
-            .logo-tile {
-                height: 56px;
-                width: 56px;
-            }
-
-            .logo-tile img {
-                max-height: 56px;
-                max-width: 56px;
-            }
-
-            .logo-tile.text-mark {
-                font-size: 15px;
-            }
-
-            .body {
-                font-size: 16px;
-                padding-bottom: 20px;
-            }
-
-            .timeline-list {
-                padding-left: 22px;
-            }
-
-            .bio-heading {
-                font-size: 28px;
-                margin-top: 28px;
-                padding: 0 15px;
-            }
-
-            .bio-copy {
-                padding: 0 15px;
-            }
-
-            .featured-projects {
-                padding: 0 15px;
-            }
-
-            .featured-projects h2 {
-                font-size: 28px;
-            }
-
-            .logo-jacket {
-                padding: 0 15px;
-            }
-
-            .logo-jacket h2 {
-                font-size: 28px;
-            }
-
-            .jacket-grid {
-                gap: 24px 16px;
-                grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
-            }
-        }
-
-        @media (max-width: 640px) {
-            .timeline-item {
-                grid-template-columns: 62px 16px minmax(0, 1fr);
-                column-gap: 8px;
-            }
-
-            .date {
-                font-size: 13px;
-            }
-
-            .mark {
-                display: none;
-            }
-
-            .body p {
-                margin-bottom: 15px;
-            }
-
-            .timeline-list {
-                padding-left: 24px;
-            }
-        }
-        .projects {
-            margin: 0 auto 56px;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .project-stats {
-            color: #6b6b6b;
-            margin: 2px 0 6px;
-        }
-
-        .project-stats strong {
-            color: #2a78d6;
-            font-size: 1.15em;
-        }
-
-        .project {
-            border-bottom: 1px solid #eeeeee;
+        /* KPI stat tiles (matching blog release notes) */
+        .kpis {
             display: grid;
-            gap: 16px;
-            grid-template-columns: 80px minmax(0, 1fr);
-            padding: 14px 0;
+            gap: 12px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            margin: 0 0 44px;
         }
 
-        .project img {
-            border: 1px solid #cccccc;
-            border-radius: 4px;
-            display: block;
-            height: 80px;
-            object-fit: cover;
-            width: 80px;
+        .kpi {
+            background: var(--surface);
+            border: 1px solid var(--rule);
+            border-radius: 10px;
+            padding: 15px 16px 14px;
         }
 
-        .project p {
-            font-size: 17px;
+        .kpi p {
             margin: 0;
-            max-width: 830px;
         }
 
-        .project-text p + p,
-        .project-text ul + p {
-            margin-top: 12px;
+        .kpi-value {
+            color: var(--accent);
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+            line-height: 1.08;
         }
 
-        .project-text ul {
-            font-size: 17px;
-            margin: 10px 0 0;
-            max-width: 830px;
-            padding-left: 20px;
+        .kpi-label {
+            color: var(--ink);
+            font-size: 15px;
+            font-weight: 700;
+            margin-top: 3px;
         }
 
-        .project-text li + li {
-            margin-top: 2px;
-        }
-
-        .project-text .project-name + p {
+        .kpi-detail {
+            color: var(--muted);
+            font-size: 13.5px;
+            line-height: 1.35;
             margin-top: 4px;
         }
 
-        .band {
-            background: #eeeeee;
-            padding: 40px 0 48px;
+        /* Sections */
+        section {
+            border-top: 1px solid var(--rule);
+            padding: 34px 0 38px;
         }
 
-        .band-white {
-            background: transparent;
+        .section-head {
+            align-items: baseline;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 20px;
         }
 
-        .band-inner,
-        .writing {
-            margin: 0 auto;
-            max-width: 970px;
-            padding: 0 15px;
+        h2 {
+            color: var(--ink);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            margin: 0;
+            text-transform: uppercase;
         }
 
-        .writing {
-            margin-bottom: 56px;
+        .section-more {
+            color: var(--muted);
+            font-size: 14px;
+            text-decoration: none;
         }
 
-        .band .bio-heading {
-            margin-top: 0;
+        .section-more:hover {
+            color: var(--ink);
+            text-decoration: underline;
         }
 
-        .band .bio-copy,
-        .band .logo-jacket {
-            margin-bottom: 0;
+        /* Flagship work cards */
+        .work-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
         }
 
-        .band .project:last-child {
-            border-bottom: 0;
-            padding-bottom: 0;
+        .work-card {
+            display: grid;
+            gap: 16px;
+            grid-template-columns: 72px minmax(0, 1fr);
         }
 
-        .band .jacket-grid img {
-            mix-blend-mode: multiply;
+        .work-card img {
+            border: 1px solid var(--rule-strong);
+            border-radius: 8px;
+            display: block;
+            height: 72px;
+            object-fit: cover;
+            width: 72px;
         }
 
-        .band .writing {
-            margin-bottom: 0;
+        .work-title {
+            color: var(--ink);
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+            margin: 0 0 3px;
         }
 
-        .writing ul {
-            font-size: 17px;
+        .work-title a {
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        .work-title a:hover {
+            color: var(--link);
+            text-decoration: underline;
+        }
+
+        .work-stats {
+            color: var(--muted);
+            font-size: 14.5px;
+            margin: 0 0 6px;
+        }
+
+        .work-stats strong {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .work-desc {
+            font-size: 15.5px;
+            margin: 0;
+        }
+
+        .work-links {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 6px;
+        }
+
+        /* Compact side projects */
+        .side-grid {
+            display: grid;
+            gap: 12px;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            margin-top: 26px;
+            padding-top: 22px;
+            border-top: 1px dashed var(--rule);
+        }
+
+        .side-item {
+            background: var(--surface);
+            border: 1px solid var(--rule);
+            border-radius: 8px;
+            padding: 12px 14px;
+        }
+
+        .side-item-title {
+            color: var(--ink);
+            font-size: 15px;
+            font-weight: 700;
+            margin: 0 0 3px;
+        }
+
+        .side-item-title a {
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        .side-item-title a:hover {
+            color: var(--link);
+            text-decoration: underline;
+        }
+
+        .side-item p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        code {
+            background: #eaeef4;
+            border-radius: 3px;
+            color: var(--ink);
+            font-size: 0.88em;
+            padding: 1px 4px;
+        }
+
+        /* Writing & Press */
+        .post-list {
             list-style: none;
             margin: 0;
             padding: 0;
         }
 
-        .writing li {
-            margin: 5px 0;
-        }
-
-        .writing time {
-            color: #666666;
-            display: inline-block;
-            min-width: 82px;
-        }
-
-        .writing-intro {
-            font-size: 17px;
-            margin: 0 0 18px;
-            max-width: 830px;
-        }
-
-        .publications {
-            margin: 0 auto;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .pub {
-            border-left: 4px solid #aaaaaa;
-            font-size: 16px;
-            margin-bottom: 16px;
-            padding: 2px 0 2px 12px;
-        }
-
-        .pub:last-child {
-            margin-bottom: 0;
-        }
-
-        .pub-title {
-            color: #333333;
-            display: inline;
-            font-weight: 600;
-        }
-
-        .pub-venue {
-            color: #008800;
-            display: inline;
-            margin-left: 6px;
-        }
-
-        .pub-detail {
-            color: #555555;
-            display: block;
-            margin-top: 3px;
-            max-width: 800px;
-        }
-
-        .misc {
-            margin: 48px auto 0;
-            max-width: 970px;
-            padding: 0 15px;
-        }
-
-        .misc ul {
-            font-size: 16px;
-            margin: 0;
-            max-width: 830px;
-            padding-left: 20px;
-        }
-
-        .misc li {
-            margin: 6px 0;
-        }
-
-        ul.freelance-intro {
-            padding-left: 22px;
-        }
-
-        .freelance-intro {
-            font-size: 17px;
-            margin: 0 0 20px;
-            max-width: 830px;
-        }
-
-        .mosaic {
-            border-radius: 24px;
+        .post-list li {
+            align-items: baseline;
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            margin: 0 auto;
-            max-width: 1200px;
-            overflow: hidden;
-            width: calc(100% - 30px);
+            gap: 4px 14px;
+            grid-template-columns: 78px minmax(0, 1fr);
+            padding: 6px 0;
         }
 
-        .mosaic .tile {
-            aspect-ratio: 860 / 700;
-            background: #111111;
-            overflow: hidden;
-            position: relative;
+        .post-list time {
+            color: var(--muted);
+            font-size: 14px;
+            font-variant-numeric: tabular-nums;
         }
 
-        .tile-link {
-            color: #ffffff;
-            display: block;
-            height: 100%;
+        .post-list a {
+            color: var(--ink);
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: underline;
+            text-decoration-color: rgba(24, 26, 31, 0.24);
+            text-underline-offset: 3px;
+        }
+
+        .post-list a:hover {
+            color: var(--link);
+            text-decoration-color: currentColor;
+        }
+
+        .press-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 24px;
+            padding-top: 22px;
+            border-top: 1px dashed var(--rule);
+        }
+
+        .press-item {
+            border-left: 3px solid var(--accent);
+            padding: 2px 0 2px 14px;
+        }
+
+        .press-meta {
+            color: var(--muted);
+            font-size: 13.5px;
+            font-weight: 600;
+            margin: 0 0 2px;
+        }
+
+        .press-meta strong {
+            color: var(--ink);
+        }
+
+        .press-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin: 0 0 2px;
+        }
+
+        .press-desc {
+            color: var(--muted);
+            font-size: 14.5px;
+            margin: 0;
+        }
+
+        /* Experience */
+        .exp-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .exp-row {
+            display: grid;
+            gap: 4px 16px;
+            grid-template-columns: 118px minmax(0, 1fr);
+        }
+
+        .exp-date {
+            color: var(--muted);
+            font-size: 14px;
+            font-variant-numeric: tabular-nums;
+            padding-top: 2px;
+        }
+
+        .exp-role {
+            color: var(--ink);
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0 0 2px;
+        }
+
+        .exp-role a {
+            color: var(--ink);
             text-decoration: none;
         }
 
-        .mosaic img {
-            display: block;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 400ms ease;
-            width: 100%;
+        .exp-role a:hover {
+            color: var(--link);
+            text-decoration: underline;
         }
 
-        .tile-name {
-            background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75));
-            bottom: 0;
-            font-size: 16px;
-            left: 0;
-            line-height: 1.3;
-            padding: 40px 16px 14px;
-            position: absolute;
-            right: 0;
+        .exp-desc {
+            color: var(--text);
+            font-size: 15px;
+            margin: 0;
         }
 
-        .tile-name {
-            opacity: 0;
-            transition: opacity 200ms ease;
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--rule);
+            color: var(--muted);
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 14px;
+            gap: 8px 16px;
+            justify-content: space-between;
+            padding-top: 22px;
         }
 
-        .tile:hover img,
-        .tile:focus-within img {
-            transform: scale(1.04);
+        footer a {
+            color: var(--muted);
+            text-decoration: none;
         }
 
-        .tile:hover .tile-name,
-        .tile:focus-within .tile-name {
-            opacity: 1;
+        footer a:hover {
+            color: var(--ink);
+            text-decoration: underline;
         }
 
-        @media (hover: none) {
-            .tile-name {
-                opacity: 1;
-            }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
         }
 
-        @media (max-width: 720px) {
-            .project p,
-            .project-text ul,
-            .writing ul,
-            .freelance-intro {
-                font-size: 16px;
+        @media (max-width: 680px) {
+            .wrap {
+                padding: 26px 16px 56px;
             }
 
-            .mosaic {
-                border-radius: 16px;
-                grid-template-columns: repeat(2, minmax(0, 1fr));
+            .portrait {
+                flex-basis: 68px;
+                height: 68px;
+                width: 68px;
             }
 
-            .mosaic .tile:last-child:nth-child(odd) {
-                aspect-ratio: 860 / 350;
-                grid-column: span 2;
+            h1 {
+                font-size: 24px;
             }
 
-            .tile-name {
-                font-size: 13px;
-                padding: 24px 10px 8px;
+            .thesis {
+                font-size: 21px;
+            }
+
+            .kpis {
+                grid-template-columns: 1fr;
+                margin-bottom: 34px;
+            }
+
+            .work-card {
+                grid-template-columns: 56px minmax(0, 1fr);
+                gap: 12px;
+            }
+
+            .work-card img {
+                height: 56px;
+                width: 56px;
+            }
+
+            .side-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .post-list li {
+                grid-template-columns: 1fr;
+                gap: 1px;
+                padding: 8px 0;
+            }
+
+            .exp-row {
+                grid-template-columns: 1fr;
+                gap: 2px;
             }
         }
     </style>
 </head>
 
 <body>
-    <header class="masthead">
-        <img class="portrait" src="images/me.jpeg" alt="Profile picture of Joel Cook" />
-
-        <div class="intro">
-            <h1>Joel Cook</h1>
-            <p class="tagline">Applied AI &amp; Systems Engineer — private AI, search, and fast web software</p>
-
-            <nav class="socials" aria-label="Social and resume links">
-                <a href="https://x.com/JoelTCook_" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
-                    <svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill="currentColor"
-                            d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
-                    </svg>
-                </a>
-                <a href="https://github.com/joelcook" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <svg viewBox="0 0 16 16" aria-hidden="true">
-                        <path fill="currentColor"
-                            d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.24.49-2.71-.95-2.71-.95-.37-.93-.9-1.18-.9-1.18-.73-.5.06-.49.06-.49.81.06 1.24.84 1.24.84.72 1.23 1.89.87 2.35.67.07-.52.28-.87.51-1.07-1.79-.2-3.67-.9-3.67-3.98 0-.88.31-1.6.83-2.16-.08-.2-.36-1.02.08-2.13 0 0 .68-.22 2.2.82A7.66 7.66 0 0 1 8 3.82c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.11.17 1.93.08 2.13.52.56.83 1.28.83 2.16 0 3.09-1.88 3.77-3.68 3.97.29.25.55.74.55 1.5v2.18c0 .21.15.46.55.38A8 8 0 0 0 8 0Z" />
-                    </svg>
-                </a>
-                <a href="https://huggingface.co/joeltcook" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill="currentColor"
-                            d="M1.4446 11.5059c0 1.1021.1673 2.1585.4847 3.1563-.0378-.0028-.0691-.0058-.1058-.0058-.4209 0-.8015.16-1.0704.4512-.3454.3737-.4984.8335-.4316 1.293a1.576 1.576 0 0 0 .2148.5978c-.2319.1864-.4018.4456-.4844.7578-.0646.2448-.131.7543.2149 1.2794a1.4552 1.4552 0 0 0-.0625.1055c-.208.3923-.2207.8372-.0371 1.25.2783.6258.9696 1.1175 2.3126 1.6467.8356.3292 1.5988.5411 1.6056.543 1.1046.2847 2.104.4277 2.969.4277 1.4173 0 2.4754-.3849 3.1525-1.1446 1.538.2651 2.791.1403 3.592.006.6773.7555 1.7332 1.1387 3.1467 1.1387.8649 0 1.8643-.143 2.969-.4278.0068-.0019.77-.2138 1.6056-.543 1.343-.5292 2.0343-1.0208 2.3126-1.6466.1836-.4129.171-.8577-.037-1.25a1.4685 1.4685 0 0 0-.0626-.1056c.346-.525.2795-1.0346.2149-1.2793-.0826-.3122-.2525-.5714-.4844-.7579.11-.1816.1831-.3788.2148-.5977.0669-.4595-.0862-.9193-.4316-1.293-.2688-.2913-.6495-.4513-1.0704-.4513-.0209 0-.0376.0008-.0588.0018.3162-.9966.4846-2.0518.4846-3.1523 0-5.807-4.7362-10.5144-10.5789-10.5144-5.8426 0-10.5788 4.7073-10.5788 10.5144Zm10.5788-9.4831c5.2727 0 9.5476 4.246 9.5476 9.483a9.4201 9.4201 0 0 1-.2696 2.2365c-.0039-.0047-.0079-.011-.0117-.0156-.274-.3255-.6679-.5059-1.1075-.5059-.352 0-.714.1155-1.0763.3438-.2403.1517-.5058.422-.7793.7598-.2534-.3492-.608-.5832-1.0137-.6465a1.5174 1.5174 0 0 0-.2344-.0176c-.9263 0-1.4828.7993-1.6935 1.5177-.1046.2426-.6065 1.3482-1.3614 2.0978-1.1681 1.1601-1.4458 2.3534-.8396 3.6382-.843.1029-1.5836.0927-2.365-.006.5906-1.212.3626-2.4388-.8426-3.6322-.755-.7496-1.2568-1.8552-1.3614-2.0978-.2107-.7184-.7673-1.5177-1.6935-1.5177-.078 0-.1568.0054-.2344.0176-.4057.0633-.7604.2973-1.0137.6465-.2735-.3379-.539-.6081-.7794-.7598-.3622-.2283-.7243-.3438-1.0762-.3438-.4266 0-.8094.171-1.0821.4786a9.4208 9.4208 0 0 1-.2598-2.1936c0-5.237 4.2749-9.483 9.5475-9.483zM8.6443 7.0036c-.4838.0043-.9503.2667-1.1934.7227-.3536.6633-.1006 1.4873.5645 1.84.351.1862.4883-.5261.836-.6485.3107-.1095.841.399 1.0078.086.3536-.6634.1025-1.4874-.5625-1.84a1.3659 1.3659 0 0 0-.6524-.1602Zm6.8403 0c-.2199-.002-.4426.05-.6504.1602-.665.3526-.9181 1.1766-.5645 1.84.1669.313.6971-.1955 1.0079-.086.3476.1224.4867.8347.838.6485.6649-.3527.916-1.1767.5624-1.84-.243-.456-.7096-.7184-1.1934-.7227Zm-9.7565 1.418a.8768.8768 0 0 0-.877.877c0 .4846.3925.877.877.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zm12.6434 0c-.4845 0-.879.3925-.879.877 0 .4846.3945.877.879.877a.8768.8768 0 0 0 .877-.877.8768.8768 0 0 0-.877-.877zM8.7927 11.459c-.179-.003-.2793.1107-.2793.416 0 .8097.3874 2.125 1.4279 2.924.207-.7123 1.3453-1.2832 1.5079-1.2012.2315.1167.2191.4417.6074.7266.3884-.285.374-.6098.6056-.7266.1627-.082 1.3009.4889 1.5079 1.2012 1.0404-.799 1.4278-2.1144 1.4278-2.924 0-1.2212-1.583.6402-3.5413.6485-1.4686-.0061-2.7266-1.0558-3.2639-1.0645zM4.312 14.4768c.5792.365 1.6964 2.2751 2.1056 3.0177.1371.2488.371.3536.582.3536.4188 0 .7465-.4138.0391-.9395-1.0636-.791-.6914-2.0846-.1836-2.1642a.4302.4302 0 0 1 .0664-.004c.4616 0 .666.7892.666.7892s.5959 1.4898 1.6213 2.508c.942.9356 1.062 1.703.4961 2.6661-.0164-.004-.0159.0236-.1484.2149-.1853.2673-.4322.4688-.7188.6152-.5062.2269-1.1397.2696-1.7833.2696-1.037 0-2.1017-.1824-2.6975-.336-.0293-.0075-3.6505-.9567-3.1916-1.8224.0771-.1454.2033-.2031.3633-.2031.6463 0 1.823.9551 2.3283.9551.113 0 .196-.0865.2285-.2031.2249-.8045-3.2787-1.0522-2.9846-2.1642.0519-.1967.193-.2757.3907-.2754.854 0 2.7704 1.4923 3.172 1.4923.0307 0 .0525-.0085.0645-.0274.2012-.3227.1096-.5865-1.3087-1.4395-1.4182-.8533-2.4315-1.329-1.8653-1.9416.0651-.0707.1574-.1015.2695-.1015.8611.0002 2.8948 1.84 2.8948 1.84s.5487.5683.8809.5683c.0762 0 .1416-.0315.1855-.1054.2355-.3946-2.1858-2.2183-2.3224-2.971-.0926-.51.0641-.7676.3555-.7676-.0006.008.1701-.0285.4942.1759zm16.2257.5918c-.1366.7526-2.5579 2.5764-2.3224 2.9709.044.074.1092.1055.1855.1055.3321 0 .881-.5684.881-.5684s2.0336-1.8397 2.8947-1.84c.1121 0 .2044.0308.2695.1016.5662.6125-.447 1.0882-1.8653 1.9415-1.4183.853-1.51 1.1168-1.3087 1.4396.012.0188.0337.0273.0644.0273.4016 0 2.3181-1.4923 3.1721-1.4923.1977-.0002.3388.0787.3907.2754.294 1.112-3.2095 1.3597-2.9846 2.1642.0325.1166.1156.2032.2285.2032.5054 0 1.682-.9552 2.3283-.9552.16 0 .2862.0577.3633.2032.459.8656-3.1623 1.8149-3.1916 1.8224-.5958.1535-1.6605.336-2.6975.336-.6351 0-1.261-.0409-1.7638-.2599-.2949-.1472-.5488-.3516-.7383-.625-.0411-.0682-.1026-.1476-.1426-.205-.5726-.9679-.455-1.7371.4903-2.676 1.0254-1.0182 1.6212-2.508 1.6212-2.508s.2044-.7891.666-.7891a.4318.4318 0 0 1 .0665.0039c.5078.0796.88 1.3732-.1836 2.1642-.7074.5257-.3797.9395.039.9395.211 0 .445-.1047.5821-.3535.4092-.7426 1.5264-2.6527 2.1056-3.0178.5588-.3524.99-.1816.8497.5918z" />
-                    </svg>
-                </a>
-                <a href="https://www.linkedin.com/in/joelcook1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                    <svg class="li-logo" viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill="currentColor"
-                            d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.5h4.56V24H.22V8.5zM8.34 8.5h4.37v2.12h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.48 3.04 5.48 7V24h-4.56v-7.76c0-1.85-.03-4.23-2.58-4.23-2.58 0-2.97 2.01-2.97 4.09V24H8.34V8.5z" />
-                    </svg>
-                </a>
-                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=joeltcook93@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email joeltcook93@gmail.com">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path fill="currentColor"
-                            d="M4.5 6.75A2.25 2.25 0 0 1 6.75 4.5h10.5a2.25 2.25 0 0 1 2.25 2.25v10.5a2.25 2.25 0 0 1-2.25 2.25H6.75a2.25 2.25 0 0 1-2.25-2.25V6.75Zm2.25-.75a.75.75 0 0 0-.75.75v.55l6 4.29 6-4.29v-.55a.75.75 0 0 0-.75-.75H6.75Zm11.25 3.15-5.56 3.97a.75.75 0 0 1-.88 0L6 9.15v8.1c0 .41.34.75.75.75h10.5c.41 0 .75-.34.75-.75v-8.1Z" />
-                    </svg>
-                </a>
-                <span class="resume-links">
-                    <a class="pill" href="/resume/" aria-label="View 1-page resume">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path fill="currentColor" d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6H6Zm7 1.5L18.5 9H13V3.5ZM8 13h8v1.5H8V13Zm0 3.5h8V18H8v-1.5Zm0-7h3.5V11H8V9.5Z" />
-                        </svg>
-                        Resume
-                    </a>
-                    <a class="pill pill-outline" href="/joel-cook-resume.pdf" aria-label="Download 1-page PDF resume">PDF</a>
-                </span>
-            </nav>
-        </div>
-    </header>
-
-    <hr class="top-rule" />
-
-    <main>
-        <section class="timeline" aria-label="Work history">
-
-            <article class="timeline-item">
-                <div class="date">2025 - </div>
-                <div class="rail" aria-hidden="true"></div>
-                <div class="mark">
-                    <a class="logo-tile" href="https://www.irsc.edu/" target="_blank" rel="noopener noreferrer"
-                        aria-label="Indian River State College">
-                        <img src="images/irsc-icon.png" alt="" />
-                    </a>
+    <main class="wrap">
+        <header>
+            <div class="hero-top">
+                <img class="portrait" src="images/me.jpeg" alt="Joel Cook" />
+                <div class="identity">
+                    <h1>Joel Cook</h1>
+                    <p class="role-line">Applied AI &amp; Systems Engineer</p>
                 </div>
-                <div class="body">
-                    <p><strong>AI Architect · <a href="https://www.irsc.edu/">Indian River State College</a></strong></p>
-                    <p>Built the college’s <a href="https://www.irsc.edu/">main website</a>, <a href="https://chat.riverboard.org">AI advisor</a>, and <a href="https://learn.riverboard.org/how-it-works">learning platform</a>, and cut over $600k in vendor costs.</p>
-                </div>
-            </article>
+            </div>
 
-            <article class="timeline-item">
-                <div class="date">2023 - </div>
-                <div class="rail" aria-hidden="true"></div>
-                <div class="mark">
-                    <div class="logo-tile text-mark" aria-hidden="true">JC</div>
-                </div>
-                <div class="body">
-                    <p><strong>Independent software engineer</strong></p>
-                    <p>Engineered launch sites and AWS infrastructure for Jeep, Ram, Dodge, and Fiat with <a href="https://www.iconixinc.com/">Iconix Inc.</a></p>
-                </div>
-            </article>
+            <p class="thesis">I build private AI, custom search models, and fast web software that replace expensive vendor stacks.</p>
 
-            <article class="timeline-item">
-                <div class="date">2022 - 2024</div>
-                <div class="rail" aria-hidden="true"></div>
-                <div class="mark">
-                    <a class="logo-tile" href="https://www.modea.com/" target="_blank" rel="noopener noreferrer"
-                        aria-label="Modea">
-                        <img src="images/modea.png" alt="" />
-                    </a>
-                </div>
-                <div class="body">
-                    <p><strong>Software Engineer · <a href="https://www.modea.com/">Modea</a></strong></p>
-                    <p>Shipped Ballad Health’s HIPAA-compliant <a href="https://apps.apple.com/us/app/ballad-health/id1192749804">patient app</a> on Epic’s MyChart SDK, rated 4.6 stars.</p>
-                </div>
-            </article>
+            <div class="actions">
+                <a class="btn" href="/resume/">Resume</a>
+                <a class="btn btn-outline" href="/joel-cook-resume.pdf">PDF</a>
+                <nav class="action-links" aria-label="Links">
+                    <a href="https://github.com/joelcook" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://huggingface.co/joeltcook" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+                    <a href="https://www.linkedin.com/in/joelcook1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://x.com/JoelTCook_" target="_blank" rel="noopener noreferrer">X</a>
+                    <a href="mailto:joeltcook93@gmail.com">joeltcook93@gmail.com</a>
+                </nav>
+            </div>
 
-            <article class="timeline-item">
-                <div class="date">2019 - 2022</div>
-                <div class="rail" aria-hidden="true"></div>
-                <div class="mark">
-                    <a class="logo-tile" href="https://www.flosports.tv/" target="_blank" rel="noopener noreferrer"
-                        aria-label="FloSports">
-                        <img src="images/flo.png" alt="" />
-                    </a>
+            <div class="kpis" aria-label="Key results">
+                <div class="kpi">
+                    <p class="kpi-value">$600k+</p>
+                    <p class="kpi-label">vendor costs cut</p>
+                    <p class="kpi-detail">data migration, hosting, and AI built in-house</p>
                 </div>
-                <div class="body">
-                    <p><strong>Software Engineer · <a href="https://www.flosports.tv/">FloSports</a></strong></p>
-                    <p>Built real-time stats and broadcast graphics software reaching millions of sports fans.</p>
+                <div class="kpi">
+                    <p class="kpi-value">94.6%</p>
+                    <p class="kpi-label">manual RAG accuracy</p>
+                    <p class="kpi-detail">1.1% false detail across 7,774 pages</p>
                 </div>
-            </article>
+                <div class="kpi">
+                    <p class="kpi-value">74–76%</p>
+                    <p class="kpi-label">smaller web apps</p>
+                    <p class="kpi-detail">190 KB homepage, 196 ms p95 local AI</p>
+                </div>
+            </div>
+        </header>
 
-            <article class="timeline-item">
-                <div class="date">2018 - 2019</div>
-                <div class="rail" aria-hidden="true"></div>
-                <div class="mark">
-                    <a class="logo-tile" href="https://fanhero.com/" target="_blank" rel="noopener noreferrer"
-                        aria-label="FanHero">
-                        <img src="images/fanhero.webp" alt="" />
-                    </a>
-                </div>
-                <div class="body">
-                    <p><strong>Mobile Application Developer · <a href="https://fanhero.com/">FanHero</a></strong></p>
-                    <p>Launched Orlando City SC’s official <a href="https://play.google.com/store/apps/details?id=com.ocsc.lionnation&amp;hl=en_US">LionNation</a> app to 15k+ downloads.</p>
-                </div>
-            </article>
+        <section aria-labelledby="built-title">
+            <div class="section-head">
+                <h2 id="built-title">What I’ve built</h2>
+                <a class="section-more" href="https://github.com/joelcook" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            </div>
 
-        </section>
+            <div class="work-list">
+                <article class="work-card">
+                    <a href="https://chat.riverboard.org"><img src="images/thumb-riverguide.jpg" width="240" height="240" alt="RiverGuide" /></a>
+                    <div>
+                        <h3 class="work-title"><a href="https://chat.riverboard.org">RiverGuide</a></h3>
+                        <p class="work-stats"><strong>9,000+</strong> chats/wk (v1) · <strong>$47k/yr</strong> saved · <strong>74%</strong> smaller homepage</p>
+                        <p class="work-desc">College AI advisor running on Cloudflare Workers, D1, and KV. Searches 2,400 official pages with a retriever I fine-tuned in-house (+48% accuracy), strips PII on the user’s device via Rampart Edge, verifies every link and phone number, runs live campus workflows, and streams from local Gemma 4 26B on vLLM behind a Rust gateway.</p>
+                        <p class="work-links"><a href="https://chat.riverboard.org">Live app</a> · <a href="/blog/embeddings-lost-so-i-trained-one/">Search write-up</a> · <a href="/blog/cutting-wire-bytes-by-three-quarters/">Wire-bytes write-up</a> · <a href="/blog/search-the-site-dont-copy-it/">54-question evals</a></p>
+                    </div>
+                </article>
 
-        <section aria-labelledby="bio-title">
-            <h2 class="bio-heading" id="bio-title">bio</h2>
-            <div class="bio-copy">
-                <p class="project-stats"><strong>$600k+</strong> in vendor costs cut · <strong>8+</strong> years shipping production systems</p>
-                <p>Joel Cook is an applied AI and systems engineer in Florida. He builds end-to-end software across regulated industries — private AI, custom search and reranking, edge web apps, and cloud infrastructure — replacing expensive vendor stacks with small, measurable systems.</p>
-                <ul>
-                    <li><strong>Built for private data:</strong> answers come from official sources, access to systems of record is read-only, and personal information is stripped in the browser before a request leaves the device.</li>
-                    <li><strong>End-to-end ownership:</strong> fine-tunes retrieval models, serves local LLMs on vLLM, writes edge workers and low-dependency backends, and trims wire bytes until pages load fast on mobile.</li>
-                    <li><strong>Track record:</strong> HIPAA-compliant patient software on Epic for Ballad Health, live sports broadcast graphics on Google Cloud at FloSports, AWS launch infrastructure for Stellantis brands, and applied AI platforms in public higher education.</li>
-                </ul>
+                <article class="work-card">
+                    <a href="https://learn.riverboard.org/how-it-works"><img src="images/thumb-irsc-learn.jpg" width="240" height="240" alt="IRSC Learn" /></a>
+                    <div>
+                        <h3 class="work-title"><a href="https://learn.riverboard.org/how-it-works">IRSC Learn</a></h3>
+                        <p class="work-stats"><strong>50</strong> open textbooks · <strong>76%</strong> smaller cold load · <strong>196 ms</strong> p95 local AI</p>
+                        <p class="work-desc">Zero-cost course platform replacing commercial textbook paywalls, built in framework-free ASGI Python, PostgreSQL, SQLite FTS5, and plain ES modules. Ships an optional local study coach (150/150 concurrent requests passing on one RTX 4090) with a one-click student opt-out, copyright firewall, ADA Title II reader, read-only faculty MCP server, and post-quantum TLS 1.3.</p>
+                        <p class="work-links"><a href="https://learn.riverboard.org/how-it-works">How it works</a> · <a href="/blog/irsc-learn-no-framework-one-gpu/">Architecture write-up</a></p>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <a href="/blog/engineering-manuals-on-one-gpu/"><img src="images/thumb-engineering-rag.jpg" width="240" height="240" alt="94.6% accuracy vs 73%, 1.1% false detail vs 19%" /></a>
+                    <div>
+                        <h3 class="work-title"><a href="/blog/engineering-manuals-on-one-gpu/">Engineering manual RAG benchmark</a></h3>
+                        <p class="work-stats"><strong>94.6%</strong> accuracy vs 73% · <strong>1.1%</strong> false detail vs 19% · <strong>7,774</strong> pages</p>
+                        <p class="work-desc">Local-first retrieval and verification pipeline across 15 official state engineering design manuals, independently cross-graded across 163 questions. Fuses fine-tuned 0.6B embedding and reranker models with SQLite FTS5, uses deterministic code for edition diffs (100%) and math (100%), and runs text lookups at $0 on one RTX 4090 with on-demand PDF vision for CAD figures.</p>
+                        <p class="work-links"><a href="/blog/engineering-manuals-on-one-gpu/">Benchmark write-up</a></p>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/"><img src="images/thumb-classifier.jpg" width="240" height="240" alt="946k records migrated, $600k+ saved" /></a>
+                    <div>
+                        <h3 class="work-title"><a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">Workday-to-Banner classifier</a></h3>
+                        <p class="work-stats"><strong>946,091</strong> records moved · <strong>$600,000</strong> not spent</p>
+                        <p class="work-desc">Moved every document record from Workday into Banner using owner-approved rules, PII masking before matching, and audited fallbacks instead of paying a $600k consulting quote.</p>
+                        <p class="work-links"><a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">Write-up</a></p>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <a href="https://www.irsc.edu/"><img src="images/thumb-irsc-edu.jpg" width="240" height="240" alt="irsc.edu" /></a>
+                    <div>
+                        <h3 class="work-title"><a href="https://www.irsc.edu/">irsc.edu</a></h3>
+                        <p class="work-stats"><strong>250,000</strong> visitors/mo · <strong>84%</strong> less on hosting ($50k → $8k)</p>
+                        <p class="work-desc">Rebuilt the college’s main site from scratch (WordPress/PHP on Pantheon) with live emergency alerts, catalog and event sync, and an AI plugin that turns PDFs into accessible web pages.</p>
+                        <p class="work-links"><a href="https://www.irsc.edu/">Live site</a> · <a href="/blog/eighty-four-percent-less-on-hosting/">Hosting write-up</a></p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="side-grid" aria-label="Open source and side projects">
+                <div class="side-item">
+                    <p class="side-item-title"><a href="https://huggingface.co/joeltcook/riverguide-retriever-full" target="_blank" rel="noopener noreferrer">RiverGuide Retriever</a></p>
+                    <p>Open-weights fine-tuned <code>Qwen3-Embedding-0.6B</code> on Hugging Face. 88% of real questions answered vs 59%; ~15 ms GPU search (<a href="https://github.com/joelcook/riverguide-retriever">code</a>).</p>
+                </div>
+                <div class="side-item">
+                    <p class="side-item-title"><a href="https://github.com/joelcook/bento" target="_blank" rel="noopener noreferrer">Bento</a></p>
+                    <p>Single-file native C text editor that builds both a raylib GUI and a VT100 terminal editor, with tabs, command palette, and 7-language highlighting.</p>
+                </div>
+                <div class="side-item">
+                    <p class="side-item-title"><a href="https://riverboard.org" target="_blank" rel="noopener noreferrer">RiverBoard</a></p>
+                    <p>Zero-dependency team tracker (Python stdlib, SQLite, plain JS) connected to Claude over MCP, tracking estimated vendor savings per project.</p>
+                </div>
+                <div class="side-item">
+                    <p class="side-item-title"><a href="https://github.com/joelcook/swellsign" target="_blank" rel="noopener noreferrer">Swell Sign</a> · <a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm" target="_blank" rel="noopener noreferrer">Kill LinkedIn Feed</a></p>
+                    <p>Lo-fi LED hardware sign streaming live NOAA ocean buoy data, plus a Chrome extension that removes LinkedIn’s feed.</p>
+                </div>
             </div>
         </section>
 
-        <section class="band" aria-labelledby="projects-title">
-            <div class="band-inner">
-                <h2 class="section-heading" id="projects-title">projects</h2>
+        <section aria-labelledby="writing-title">
+            <div class="section-head">
+                <h2 id="writing-title">Writing &amp; press</h2>
+                <a class="section-more" href="/blog/">All posts · RSS →</a>
+            </div>
 
-                <div class="project">
-                    <a href="https://chat.riverboard.org"><img src="images/thumb-riverguide.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://chat.riverboard.org">RiverGuide</a></strong></p>
-                    <p class="project-stats"><strong>9,000+</strong> chats a week · <strong>$47,000</strong> a year less · <strong>63–75%</strong> smaller pages</p>
-                    <p>The college’s AI advisor on Cloudflare Workers, D1, and KV. It searches 2,400 official pages, links every answer to its source, and handles live campus workflows right in chat.</p>
-                    <ul>
-                        <li><strong>Search:</strong> a <a href="/blog/embeddings-lost-so-i-trained-one/">retriever trained in-house</a>, 48% more accurate, 26% faster, and 29% cheaper than keyword search, which stays as fallback.</li>
-                        <li><strong>Privacy &amp; guardrails:</strong> <a href="https://github.com/nationaldesignstudio/rampart">Rampart Edge</a> (1.45 MB in-browser) blocks names and ID numbers on the student’s device; server-side guards verify every link and phone number against official records; nothing students type is logged.</li>
-                        <li><strong>Interactive workflows:</strong> live course section search, library hours, study room and tutor booking, campus maps, and forms inside the conversation.</li>
-                        <li><strong>Speed &amp; wire bytes:</strong> cut page payloads <a href="/blog/cutting-wire-bytes-by-three-quarters/">63–75%</a> (homepage 745 KB → 190 KB) and streaming SSE chat bytes 64% without touching answer quality.</li>
-                        <li><strong>Inference &amp; evals:</strong> one setting switches between local Gemma 4 26B on vLLM (RTX 4090 behind a Rust gateway) and cloud APIs; every prompt, tool, or model change is gated by a <a href="/blog/search-the-site-dont-copy-it/">54-question eval suite</a>.</li>
-                    </ul>
-                    <p><a href="/blog/the-chatbot-that-wasnt-allowed-to-guess/">Version one</a> carries the 9,000+ chats a week on Microsoft Copilot Studio, with a source-cited wiki for explanations and a database for dates and dollar amounts.</p>
+            <ul class="post-list">
+                <li><time datetime="2026-12-15">Dec 2026</time><a href="/blog/cutting-wire-bytes-by-three-quarters/">Wire bytes: 74% smaller pages, 64% smaller chat streams</a></li>
+                <li><time datetime="2026-12-15">Dec 2026</time><a href="/blog/engineering-manuals-on-one-gpu/">7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</a></li>
+                <li><time datetime="2026-12-15">Dec 2026</time><a href="/blog/irsc-learn-no-framework-one-gpu/">IRSC Learn: 50 open textbooks, no frontend framework, 196 ms local AI</a></li>
+                <li><time datetime="2026-10-24">Oct 2026</time><a href="/blog/embeddings-lost-so-i-trained-one/">Search: 48% more accurate, 26% faster, 29% cheaper</a></li>
+                <li><time datetime="2026-10-21">Oct 2026</time><a href="/blog/search-the-site-dont-copy-it/">RiverGuide 2 searches the college’s own 2,389 pages</a></li>
+                <li><time datetime="2026-09-12">Sep 2026</time><a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">946,091 document records sorted in-house, not by a $600,000 contract</a></li>
+                <li><time datetime="2026-09-12">Sep 2026</time><a href="/blog/eighty-four-percent-less-on-hosting/">Hosting: $50,000 down to $8,000</a></li>
+                <li><time datetime="2026-07-23">Jul 2026</time><a href="/blog/the-patch-that-came-too-late/">Our giving site was hacked. A leftover API token kept the attacker in.</a></li>
+                <li><time datetime="2026-06-23">Jun 2026</time><a href="/blog/the-chatbot-that-wasnt-allowed-to-guess/">RiverGuide: 9,000+ chats a week, $47,000 a year less</a></li>
+            </ul>
+
+            <div class="press-list" aria-label="External publications and press">
+                <div class="press-item">
+                    <p class="press-meta"><strong>Superhuman</strong> · Dec 2026 · Quoted</p>
+                    <p class="press-title"><a href="https://blog.superhuman.com/indian-river-state-college-ai-groundwork/" target="_blank" rel="noopener noreferrer">Before the Agents: What Indian River State College Built First</a></p>
+                    <p class="press-desc">Quoted on why frontier models don’t matter until institutional data is clean and machine-readable.</p>
+                </div>
+                <div class="press-item">
+                    <p class="press-meta"><strong>IRSC Substack</strong> · Oct 2026 · Author</p>
+                    <p class="press-title"><a href="https://irsctheriver.substack.com/p/how-indian-river-is-becoming-an-ai" target="_blank" rel="noopener noreferrer">How Indian River Is Becoming an AI-Ready College</a></p>
+                    <p class="press-desc">How we unified scattered calendars, fee pages, and PDFs into one clean data foundation for AI tools.</p>
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="exp-title">
+            <div class="section-head">
+                <h2 id="exp-title">Experience</h2>
+                <a class="section-more" href="/resume/">1-page resume →</a>
+            </div>
+
+            <div class="exp-list">
+                <div class="exp-row">
+                    <div class="exp-date">2025 – Present</div>
+                    <div>
+                        <p class="exp-role">AI Architect · <a href="https://www.irsc.edu/" target="_blank" rel="noopener noreferrer">Indian River State College</a></p>
+                        <p class="exp-desc">Built the college’s public website, AI advisor, open-textbook platform, and Workday-to-Banner migration in-house, cutting over $600k in vendor costs.</p>
                     </div>
                 </div>
-
-                <div class="project">
-                    <a href="https://learn.riverboard.org/how-it-works"><img src="images/thumb-irsc-learn.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://learn.riverboard.org/how-it-works">IRSC Learn</a></strong></p>
-                    <p class="project-stats"><strong>50</strong> open textbooks · <strong>76%</strong> smaller pages · <strong>~200 ms</strong> first-token local AI</p>
-                    <p>An AI-native, zero-cost course platform launching with Introduction to Humanities (HUM 1020), replacing textbook paywalls and LMS bloat with one fast workspace.</p>
-                    <ul>
-                        <li><strong>Stack:</strong> framework-free ASGI Python (uvicorn, asyncpg), PostgreSQL, SQLite FTS5 catalog search, and plain ES modules with zero frontend framework bundle.</li>
-                        <li><strong>Performance:</strong> cut cold page loads <a href="/blog/cutting-wire-bytes-by-three-quarters/">76%</a> (3.89 MB → 931 KB) and warm visits 75% via Brotli/Zstd, AVIF/WebP negotiation, subsetted variable fonts, and ETags; cut coaching SSE bytes 62% (<a href="/blog/irsc-learn-no-framework-one-gpu/">write-up</a>).</li>
-                        <li><strong>Optional study coach:</strong> grounded in course readings on local Gemma 4 26B / vLLM (~200 ms first token; 150/150 concurrent requests passing at 196 ms p95 TTFT on one RTX 4090), with a one-click student opt-out, a copyright firewall keeping library reserves out of AI, and 100% human grading.</li>
-                        <li><strong>Access &amp; security:</strong> ADA Title II reading controls, section PDF/EPUB exports, read-only faculty MCP server, and post-quantum TLS 1.3.</li>
-                    </ul>
+                <div class="exp-row">
+                    <div class="exp-date">2023 – Present</div>
+                    <div>
+                        <p class="exp-role">Independent Software Engineer · with <a href="https://www.iconixinc.com/" target="_blank" rel="noopener noreferrer">Iconix Inc.</a></p>
+                        <p class="exp-desc">Backend engineering and AWS infrastructure (EC2, Elastic Beanstalk, RDS, S3, Auth0) across <a href="/freelance/">15 vehicle launch sites</a> for Jeep, Ram, Dodge, and Fiat.</p>
                     </div>
                 </div>
-
-                <div class="project">
-                    <a href="/blog/engineering-manuals-on-one-gpu/"><img src="images/thumb-engineering-rag.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="/blog/engineering-manuals-on-one-gpu/">Engineering manual RAG benchmark</a></strong></p>
-                    <p class="project-stats"><strong>94.6%</strong> accuracy vs 73% baseline · <strong>1.1%</strong> false detail vs 19% · <strong>7,774</strong> pages</p>
-                    <p>A local-first retrieval and verification pipeline built for 15 official state engineering design manuals and evaluated against a paid cloud RAG baseline across 163 independently cross-graded questions.</p>
-                    <ul>
-                        <li><strong>Hybrid retrieval:</strong> fine-tuned Qwen3-Embedding-0.6B and Qwen3-Reranker-0.6B fused with SQLite FTS5 BM25 via reciprocal rank fusion.</li>
-                        <li><strong>Hallucination control:</strong> cut false details from 19.0% to 1.1%, missing-document fabrication from 37.0% to 1.9%, and declined 100% of out-of-scope questions (vs 79% baseline).</li>
-                        <li><strong>Deterministic tools &amp; vision:</strong> exact edition-to-edition manual diffing (100% vs 0%), deterministic calculation checks (100% vs 38%), and on-demand 150 DPI PDF page rendering for CAD figures (81.8% vs 45%).</li>
-                        <li><strong>Cost &amp; latency:</strong> local Gemma 4 26B handles text queries at $0/answer (2.9 s median), cascading to cloud vision only for figures (~$0.005/answer vs $0.018 cloud baseline).</li>
-                    </ul>
+                <div class="exp-row">
+                    <div class="exp-date">2022 – 2024</div>
+                    <div>
+                        <p class="exp-role">Software Engineer · <a href="https://www.modea.com/" target="_blank" rel="noopener noreferrer">Modea</a></p>
+                        <p class="exp-desc">Shipped Ballad Health’s HIPAA-compliant iOS and Android <a href="https://apps.apple.com/us/app/ballad-health/id1192749804" target="_blank" rel="noopener noreferrer">patient app</a> (4.6 stars), bridging Epic’s native MyChart SDK into React Native.</p>
                     </div>
                 </div>
-
-                <div class="project">
-                    <a href="https://www.irsc.edu/"><img src="images/thumb-irsc-edu.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://www.irsc.edu/">irsc.edu</a></strong></p>
-                    <p class="project-stats"><strong>250,000</strong> visitors a month · <strong><a href="/blog/eighty-four-percent-less-on-hosting/">84%</a></strong> less on hosting</p>
-                    <p>The college’s website, built from scratch in WordPress and PHP on Pantheon.</p>
-                    <ul>
-                        <li>Emergency alerts from Everbridge post to a sitewide banner.</li>
-                        <li>Events flow in from Element451 and RiverLife.</li>
-                        <li>Degree requirements come from the official catalog.</li>
-                        <li>An AI plugin turns PDFs into accessible web pages.</li>
-                    </ul>
+                <div class="exp-row">
+                    <div class="exp-date">2019 – 2022</div>
+                    <div>
+                        <p class="exp-role">Software Engineer · <a href="https://www.flosports.tv/" target="_blank" rel="noopener noreferrer">FloSports</a></p>
+                        <p class="exp-desc">Built the real-time live stats engine and on-screen broadcast graphics pipeline on Google Cloud powering thousands of games for millions of fans.</p>
                     </div>
                 </div>
-
-                <div class="project">
-                    <a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/"><img src="images/thumb-classifier.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">Workday-to-Banner classifier</a></strong></p>
-                    <p class="project-stats"><strong>946,091</strong> records moved · <strong>$600,000</strong> not spent</p>
-                    <p>Moved every document record from Workday into Banner, sorted by rules the record owners approved, instead of paying an outside consultant’s $600,000 quote.</p>
-                    <ul>
-                        <li>Names and IDs are masked before matching.</li>
-                        <li>Uncertain files go to an approved fallback, not a guess.</li>
-                        <li>An optional local model only ever sees redacted input.</li>
-                    </ul>
-                    </div>
-                </div>
-
-                <div class="project">
-                    <a href="https://riverboard.org"><img src="images/thumb-riverboard.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://riverboard.org">RiverBoard</a></strong></p>
-                    <p class="project-stats"><strong>0</strong> dependencies</p>
-                    <p>Our team’s work tracker: Python’s standard library, SQLite, and plain JavaScript.</p>
-                    <ul>
-                        <li>Teammates connect Claude to it over MCP.</li>
-                        <li>Every project carries an estimated-savings figure.</li>
-                    </ul>
-                    </div>
-                </div>
-
-                <div class="project">
-                    <a href="https://apps.apple.com/us/app/ballad-health/id1192749804"><img src="images/thumb-ballad-health.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://apps.apple.com/us/app/ballad-health/id1192749804">Ballad Health app</a></strong></p>
-                    <p class="project-stats"><strong>iOS + Android</strong> · <strong>4.6</strong> stars</p>
-                    <p>Ballad Health’s patient app, built at Modea in React Native, under HIPAA.</p>
-                    <ul>
-                        <li>Patients book appointments, pay bills, and see lab results in one app.</li>
-                        <li>Epic’s MyChart SDK is embedded natively and bridged into React Native.</li>
-                    </ul>
-                    </div>
-                </div>
-
-                <div class="project">
-                    <a href="https://www.flosports.tv/"><img src="images/thumb-flosports.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://www.flosports.tv/">FloSports live stats</a></strong></p>
-                    <p class="project-stats"><strong>Thousands</strong> of games · <strong>millions</strong> of fans</p>
-                    <p>The live stats engine behind FloSports broadcasts, built on the sports data team.</p>
-                    <ul>
-                        <li>The on-screen scoreboard, game clock, and in-game graphics.</li>
-                        <li>Every update went to Google Cloud, where the web and mobile apps pulled live scores and stats.</li>
-                    </ul>
-                    </div>
-                </div>
-
-                <div class="project">
-                    <a href="https://play.google.com/store/apps/details?id=com.ocsc.lionnation&amp;hl=en_US"><img src="images/thumb-lionnation.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://play.google.com/store/apps/details?id=com.ocsc.lionnation&amp;hl=en_US">LionNation</a></strong></p>
-                    <p class="project-stats"><strong>15k+</strong> downloads</p>
-                    <p>Orlando City SC’s official app for iOS and Android, built in Flutter with an Elixir backend.</p>
-                    <ul>
-                        <li>Fans read team news, buy tickets, and watch games live.</li>
-                        <li>I went from intern to mobile developer at <a href="https://fanhero.com/">FanHero</a>.</li>
-                    </ul>
+                <div class="exp-row">
+                    <div class="exp-date">2018 – 2019</div>
+                    <div>
+                        <p class="exp-role">Mobile Application Developer · <a href="https://fanhero.com/" target="_blank" rel="noopener noreferrer">FanHero</a></p>
+                        <p class="exp-desc">Intern to developer; built and launched Orlando City SC’s official <a href="https://play.google.com/store/apps/details?id=com.ocsc.lionnation&amp;hl=en_US" target="_blank" rel="noopener noreferrer">LionNation</a> app (Flutter + Elixir) to 15k+ downloads.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="band band-white" aria-labelledby="publications-title">
-            <div class="publications">
-                <h2 class="section-heading" id="publications-title">publications &amp; press</h2>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://blog.superhuman.com/indian-river-state-college-ai-groundwork/" target="_blank" rel="noopener noreferrer">Before the Agents: What Indian River State College Built First</a></div>
-                    <div class="pub-venue">Superhuman · Dec 2026 (quoted)</div>
-                    <div class="pub-detail">Quoted on preparing institutional data before choosing frontier models and building the college’s structured data layer.</div>
-                </div>
-
-                <div class="pub">
-                    <div class="pub-title"><a href="https://irsctheriver.substack.com/p/how-indian-river-is-becoming-an-ai" target="_blank" rel="noopener noreferrer">How Indian River Is Becoming an AI-Ready College</a></div>
-                    <div class="pub-venue">IRSC Substack · Oct 2026 (author)</div>
-                    <div class="pub-detail">Joel Cook — why AI readiness is mostly a data management problem, and how we turned scattered calendars, fee pages, and PDFs into machine-readable college data.</div>
-                </div>
+        <footer>
+            <div><a href="mailto:joeltcook93@gmail.com">joeltcook93@gmail.com</a></div>
+            <div class="footer-links">
+                <a href="/resume/">Resume</a>
+                <a href="/joel-cook-resume.pdf">PDF</a>
+                <a href="/freelance/">Freelance</a>
+                <a href="/blog/">Writing</a>
+                <a href="/feed.xml">RSS</a>
+                <a href="/llms.txt">llms.txt</a>
             </div>
-        </section>
-
-        <section class="band" aria-labelledby="writing-title">
-            <div class="writing">
-                <h2 class="section-heading" id="writing-title"><a href="/blog/">featured writing</a></h2>
-                <p class="writing-intro">Short release notes on what I built, what it saved, and what broke along the way (<a href="/blog/">all posts</a> · <a href="/feed.xml">RSS</a>).</p>
-                <ul>
-                    <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/cutting-wire-bytes-by-three-quarters/">Wire bytes: 74% smaller pages, 64% smaller chat streams</a></li>
-                    <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/engineering-manuals-on-one-gpu/">7,774 pages of engineering manuals: 94.6% accurate, 1.1% false detail</a></li>
-                    <li><time datetime="2026-12-15">Dec 2026</time> <a href="/blog/irsc-learn-no-framework-one-gpu/">IRSC Learn: 50 open textbooks, no frontend framework, 196 ms local AI</a></li>
-                    <li><time datetime="2026-10-24">Oct 2026</time> <a href="/blog/embeddings-lost-so-i-trained-one/">Search: 48% more accurate, 26% faster, 29% cheaper</a></li>
-                    <li><time datetime="2026-10-21">Oct 2026</time> <a href="/blog/search-the-site-dont-copy-it/">RiverGuide 2 searches the college’s own 2,389 pages</a></li>
-                    <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/six-hundred-thousand-dollars-and-a-document-classifier/">946,091 document records sorted in-house, not by a $600,000 contract</a></li>
-                    <li><time datetime="2026-09-12">Sep 2026</time> <a href="/blog/eighty-four-percent-less-on-hosting/">Hosting: $50,000 down to $8,000</a></li>
-                    <li><time datetime="2026-07-23">Jul 2026</time> <a href="/blog/the-patch-that-came-too-late/">Our giving site was hacked. A leftover API token kept the attacker in.</a></li>
-                    <li><time datetime="2026-06-23">Jun 2026</time> <a href="/blog/the-chatbot-that-wasnt-allowed-to-guess/">RiverGuide: 9,000+ chats a week, $47,000 a year less</a></li>
-                </ul>
-            </div>
-        </section>
-
-        <section class="band band-white" aria-labelledby="pet-projects-title">
-            <div class="band-inner">
-                <h2 class="section-heading" id="pet-projects-title">pet projects</h2>
-                <div class="project">
-                    <a href="https://github.com/joelcook/riverguide-retriever"><img src="images/thumb-retriever.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://github.com/joelcook/riverguide-retriever">RiverGuide Retriever</a></strong></p>
-                    <p class="project-stats"><strong>88%</strong> of real questions answered, not 59% · <strong>902</strong> of 942 unseen pages found, not 631</p>
-                    <p>Qwen3-Embedding-0.6B, fine-tuned to find the college page a student means by RN, BSN, or rad tech.</p>
-                    <ul>
-                        <li><strong>New abbreviations:</strong> 67 of 75 found, against 51 for keyword search.</li>
-                        <li><strong>Live:</strong> in RiverGuide since 24 October. It searches first, and Qwen answers with a third fewer model calls (<a href="/blog/embeddings-lost-so-i-trained-one/">write-up</a>).</li>
-                        <li><strong>Free:</strong> on <a href="https://huggingface.co/joeltcook/riverguide-retriever-full">Hugging Face</a>.</li>
-                    </ul>
-                    </div>
-                </div>
-                <div class="project">
-                    <a href="https://github.com/joelcook/swellsign"><img src="images/thumb-swell-sign.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://github.com/joelcook/swellsign">Swell Sign</a></strong></p>
-                    <p>A lo-fi LED sign that shows live NOAA buoy data.</p>
-                    </div>
-                </div>
-                <div class="project">
-                    <a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm"><img src="images/thumb-killnewsfeed.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://chromewebstore.google.com/detail/kill-news-feed-linkedin/lahgmfnafklopfjkmbogadjlbbappkfm">Kill News Feed for LinkedIn</a></strong></p>
-                    <p>A Chrome extension that removes LinkedIn’s news feed, so you can check messages without the scroll. Inspired by Neal Wu’s original for Facebook (<a href="https://github.com/joelcook/KillNewsFeed-LinkedIn">source</a>).</p>
-                    </div>
-                </div>
-                <div class="project">
-                    <a href="https://github.com/joelcook/bento"><img src="images/thumb-bento.jpg" width="240" height="240" alt="" /></a>
-                    <div class="project-text">
-                    <p class="project-name"><strong><a href="https://github.com/joelcook/bento">Bento</a></strong></p>
-                    <p class="project-stats"><strong>1</strong> source file · <strong>2</strong> editors · <strong>7</strong> languages</p>
-                    <p>A small native text editor in C, grown from antirez’s <a href="https://github.com/antirez/kilo">kilo</a>.</p>
-                    <ul>
-                        <li><strong>Two editors from one file:</strong> a raylib GUI, and a terminal editor that draws with plain VT100 escapes.</li>
-                        <li><strong>Features:</strong> tabs, a project sidebar, quick open, a command palette, and session restore.</li>
-                        <li><strong>Syntax highlighting:</strong> seven languages.</li>
-                    </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="band" aria-labelledby="freelance-title">
-            <div class="band-inner">
-                <h2 class="section-heading" id="freelance-title">freelance</h2>
-                <p class="project-stats freelance-intro"><strong>15</strong> launch sites, mostly for Stellantis brands</p>
-                <p class="freelance-intro">Built as a freelancer with <a href="https://www.iconixinc.com/">Iconix Inc.</a>, a creative agency in Auburn Hills, Michigan.</p>
-                <ul class="freelance-intro">
-                    <li><strong>Backend and DevOps:</strong> mine, on AWS: Elastic Beanstalk, EC2, load balancing, databases, S3, and Auth0 sign-in.</li>
-                    <li><strong>Front end:</strong> built alongside Iconix’s designer and front-end developer.</li>
-                    <li><strong>Tile art:</strong> Iconix.</li>
-                </ul>
-            </div>
-            <div class="mosaic">
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_fiat500e.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/fiat-500e.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Fiat 500e</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_wagoneer.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/wagoneer.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Wagoneer launch</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_concorde.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/concorde.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Concorde Financial</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_seva.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/seva.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">SEVA Universal · Aced Fitness Co.</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_jeep_wrangler.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/jeep-wrangler.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Jeep Wrangler launch</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_lamialamia.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/lamia-lamia.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Lamia + Lamia</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_ram1500.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/ram-1500.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Ram 1500</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_jeep_cherokee.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/jeep-cherokee.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Jeep Cherokee reveal</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_jeep_gladiator.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/jeep-gladiator.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Jeep Gladiator launch</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_dodge_demon.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/dodge-demon.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Dodge Challenger SRT Demon</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/work.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/mopar-sema.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Mopar at SEMA</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://stellantisdrivefordesign.com/" target="_blank" rel="noopener noreferrer"><img src="images/freelance/drive-for-design.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Stellantis Drive for Design</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_harps.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/harps.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Harp’s Lingerie</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.iconixinc.com/w_dodgechargerdaytona.php" target="_blank" rel="noopener noreferrer"><img src="images/freelance/dodge-charger-daytona.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Dodge Charger Daytona</span></a>
-                </div>
-                <div class="tile">
-                    <a class="tile-link" href="https://www.fiatusa.com/models/500e-giorgio-armani" target="_blank" rel="noopener noreferrer"><img src="images/freelance/fiat-armani.jpg" width="860" height="700" loading="lazy" alt="" /><span class="tile-name">Fiat 500e × Giorgio Armani</span></a>
-                </div>
-            </div>
-        </section>
-
-        <section class="band band-white" aria-label="Companies, brands, and misc">
-            <div class="logo-jacket">
-                    <h2>Nascar Jacket</h2>
-                    <div class="jacket-grid">
-                        <a href="https://www.irsc.edu/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/irsc.png" width="54" height="54" alt="Indian River State College" />
-                        </a>
-                        <a href="https://www.stellantis.com/en" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/stellantis.png" width="125" height="26" alt="Stellantis" />
-                        </a>
-                        <a href="https://www.jeep.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/jeep.png" width="89" height="37" alt="Jeep" />
-                        </a>
-                        <a href="https://www.dodge.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/dodge.svg" width="150" height="22" alt="Dodge" />
-                        </a>
-                        <a href="https://www.chrysler.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/chrysler.png" width="134" height="25" alt="Chrysler" />
-                        </a>
-                        <a href="https://www.fiatusa.com/models/500e-giorgio-armani" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/fiat.png" width="73" height="45" alt="Fiat" />
-                        </a>
-                        <a href="https://www.fiatusa.com/models/500e-giorgio-armani" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/armani.png" width="82" height="40" alt="Giorgio Armani" />
-                        </a>
-                        <a href="https://www.modea.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/modea.png" width="77" height="43" alt="Modea" />
-                        </a>
-                        <a href="https://www.balladhealth.org/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/ballad.png" width="114" height="29" alt="Ballad Health" />
-                        </a>
-                        <a href="https://www.flosports.tv/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/flosports.png" width="150" height="19" alt="FloSports" />
-                        </a>
-                        <a href="https://www.nascar.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/nascar.png" width="134" height="25" alt="NASCAR" />
-                        </a>
-                        <a href="https://www.ncaa.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/ncaa.png" width="54" height="54" alt="NCAA" />
-                        </a>
-                        <a href="https://www.themat.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/usa-wrestling.png" width="104" height="32" alt="USA Wrestling" />
-                        </a>
-                        <a href="https://fanhero.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/fanhero.png" width="110" height="30" alt="FanHero" />
-                        </a>
-                        <a href="https://www.orlandocitysc.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/orlando-city.svg" width="60" height="60" alt="Orlando City SC" />
-                        </a>
-                        <a href="https://acedfitnessco.com" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/aced.svg" width="99" height="33" alt="Aced Fitness Co" />
-                        </a>
-                        <a href="https://harps-lingerie.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/harps.png" width="77" height="43" alt="Harps Lingerie" />
-                        </a>
-                        <a href="https://mangmachine.com/" target="_blank" rel="noopener noreferrer">
-                            <img src="images/logos/mangmachine.png" width="46" height="46" alt="MangMachine" />
-                        </a>
-                    </div>
-            </div>
-
-            <div class="misc">
-                <h2 class="section-heading" id="misc-title">misc</h2>
-                <ul>
-                    <li>One-page resume in <a href="/resume/">HTML</a> or <a href="/joel-cook-resume.pdf">PDF</a>.</li>
-                    <li>Machine-readable profile at <a href="/llms.txt">llms.txt</a> and posts via <a href="/feed.xml">RSS</a>.</li>
-                    <li>0 frameworks were used to build this site — plain static HTML and CSS, no build step, no client JavaScript.</li>
-                </ul>
-            </div>
-        </section>
+        </footer>
     </main>
 </body>
 

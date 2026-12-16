@@ -14,7 +14,7 @@ Earlier, Joel shipped Ballad Health's HIPAA-compliant patient app on Epic's MyCh
 ## Work
 
 - [AI Architect, Indian River State College](https://www.irsc.edu/) (2025–present): Built the college's main website, AI advisor, and learning platform, and cut over $600k in vendor costs.
-- [Independent software engineer, with Iconix Inc.](https://www.iconixinc.com/work.php) (2023–present): Engineered 15 launch sites and AWS infrastructure (Elastic Beanstalk, EC2, load balancing, databases, S3, Auth0) for Jeep, Ram, Dodge, and Fiat.
+- [Independent software engineer, with Iconix Inc.](https://joelcook.github.io/freelance/) (2023–present): Engineered 15 launch sites and AWS infrastructure (Elastic Beanstalk, EC2, load balancing, databases, S3, Auth0) for Jeep, Ram, Dodge, and Fiat.
 - [Software Engineer, Modea](https://www.modea.com/) (2022–2024): Shipped Ballad Health's HIPAA-compliant patient app on Epic's MyChart SDK for iOS and Android (4.6 stars).
 - [Software Engineer, FloSports](https://www.flosports.tv/) (2019–2022): Built real-time stats and broadcast graphics software on Google Cloud reaching millions of sports fans.
 - [Mobile Application Developer, FanHero](https://fanhero.com/) (2018–2019): Launched Orlando City SC's official LionNation app in Flutter + Elixir to 15k+ downloads.
